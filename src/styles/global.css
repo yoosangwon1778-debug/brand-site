@@ -1,0 +1,43 @@
+/* 모든 페이지에 한 번만 적용하는 기본 스타일 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #fff;
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.7;
+  word-break: keep-all;   /* 한글을 단어 단위로 줄바꿈 */
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* 섹션 위아래 여백 (히어로처럼 여백이 없는 곳은 그 컴포넌트에서 덮어씀) */
+section {
+  padding: var(--section-y) 0;
+}
