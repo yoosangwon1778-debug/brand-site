@@ -1,38 +1,32 @@
-/* 디자인 토큰: 색 · 글꼴 · 간격을 이름으로 저장해 두고 var(--이름)으로 꺼내 씀 */
 :root {
-  /* 색 */
-  --green: #1F7A45;        /* 메인 브랜드 초록: 숫자, 강조, 태그 */
+  --green: #1F7A45;
   --green-2: #2F8F5B;
-  --navy: #1B3A6B;         /* 비전 문장, 카드 */
-  --accent: #5BA829;       /* 연두 포인트: eyebrow 막대, 로고 */
+  --navy: #1B3A6B;
+  --accent: #5BA829;
   --vision-lime: #8BD35A;
-  --ink: #1D1B18;          /* 본문 글자 */
-  --ink-2: #5C574E;        /* 보조 글자 */
-  --paper: #F4F6F4;        /* 회색 섹션 배경 */
-  --dark: #141311;         /* 푸터, 스크롤한 헤더 */
-  --night: #0E1B33;        /* 비전 밴드 배경 */
-  --board: #F6F3EA;        /* 광화문글판 판 색 */
-  --board-frame: #233452;  /* 광화문글판 테두리 */
-  --slot: #D9DDD9;         /* 사진이 없을 때 회색 상자 */
+  --ink: #1D1B18;
+  --ink-2: #5C574E;
+  --paper: #F4F6F4;
+  --dark: #141311;
+  --night: #0E1B33;
+  --board: #F6F3EA;
+  --board-frame: #233452;
+  --slot: #D9DDD9;
 
-  /* 글꼴 */
   --sans: 'Noto Sans KR', system-ui, sans-serif;
-  --serif: 'Noto Serif KR', serif;   /* 로고, 비전 글판에만 */
+  --serif: 'Noto Serif KR', serif;
 
-  /* 간격 */
-  --section-y: 120px;      /* 섹션 위아래 여백 */
-  --gutter: 240px;         /* 좌우 여백 */
-  --content-max: 1440px;   /* 내용 최대 폭 */
+  --section-y: 120px;
+  --gutter: 240px;
+  --content-max: 1440px;
 }
 
-/* 1600px 이하: 좌우 여백을 화면 폭의 7% */
 @media (max-width: 1600px) {
   :root {
     --gutter: 7vw;
   }
 }
 
-/* 900px 이하 = 모바일 */
 @media (max-width: 900px) {
   :root {
     --section-y: 80px;

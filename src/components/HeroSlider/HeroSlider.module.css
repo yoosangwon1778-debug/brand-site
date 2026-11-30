@@ -9,17 +9,11 @@
   color: #fff;
 }
 
-/* 슬라이드: 겹쳐 두고 opacity로 페이드 */
 .slide {
   position: absolute;
   inset: 0;
-  opacity: 0;
-  transition: opacity 0.8s;
 }
-.on {
-  opacity: 1;
-}
-/* 글자가 잘 읽히게 왼쪽 → 오른쪽 어두운 막 */
+
 .slide::after {
   content: "";
   position: absolute;
@@ -48,7 +42,6 @@
   font-size: 17px;
 }
 
-/* 아래 조작 줄 */
 .ctrl {
   position: absolute;
   left: 0;
@@ -81,8 +74,8 @@
   left: 0;
   top: 0;
   bottom: 0;
+  width: 33%;
   background-color: #fff;
-  transition: width 0.6s;
 }
 .circle {
   display: grid;
@@ -92,10 +85,6 @@
   border: 1.5px solid rgba(255, 255, 255, 0.6);
   border-radius: 50%;
   font-size: 12px;
-}
-.circle:hover,
-.circle:focus-visible {
-  border-color: #fff;
 }
 .scroll {
   margin-left: auto;

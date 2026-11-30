@@ -1,13 +1,6 @@
-// 페이지의 모든 문구 · 숫자 · 사진 경로를 여기에 모아 둠
-// 컴포넌트는 이 값을 import해서 props로 받아 그림 (컴포넌트 안에 글자를 직접 쓰지 않기)
-// 줄바꿈이 필요한 글은 배열로 나눔 → 컴포넌트에서 줄마다 <br/>
-// 사진: 파일은 public/images/에 넣고 src에 '/images/파일이름'을 쓰면 됨. 비어 있으면 회색 상자
-
-// 0. 하단 고정 띠
 export const notice =
   '과제용 콘셉트 시안 · 교보문고 공식 사이트가 아닙니다 · 내용은 교보문고 회사소개 페이지를 참고했습니다'
 
-// 1. 헤더 메뉴 (푸터 메뉴도 같이 씀)
 export const logo = '교보문고'
 
 export const menus = [
@@ -21,7 +14,6 @@ export const menus = [
 
 export const lang = 'KOR | ENG'
 
-// 2. 히어로 슬라이드
 export const hero = {
   eyebrow: 'SINCE 1980',
   title: ['사람은 책을 만들고,', '책은 사람을 만든다'],
@@ -30,7 +22,6 @@ export const hero = {
     '소중한 꿈을 이뤄갈 수 있도록 돕습니다.',
   ],
   slides: [
-    // 위키미디어 커먼즈 사진 (시안 그대로 픽스). 파일을 받으면 '/images/hero-1.jpg'처럼 바꾸기
     { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_Book_Centre_-_Gwanghwamun_Branch.JPG?width=1920', alt: '교보문고 광화문점' },
     { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_bookstore,_Seoul.jpg?width=1920', alt: '교보문고 매장 내부' },
     { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_Book_Centre_entrance.JPG?width=1920', alt: '교보문고 매장 입구' },
@@ -38,7 +29,6 @@ export const hero = {
   scroll: 'SCROLL ↓',
 }
 
-// 3. 회사 소개 + 숫자
 export const about = {
   eyebrow: 'ABOUT US',
   title: ['1980년,', '광화문 네거리에서 시작한 서점'],
@@ -56,7 +46,6 @@ export const about = {
   note: '수상 내역은 2026년 기준',
 }
 
-// 4. 비즈니스 (책장)
 export const business = {
   eyebrow: 'BUSINESS',
   title: '비즈니스',
@@ -64,15 +53,15 @@ export const business = {
   items: [
     {
       no: '01',
-      spine: '#1F7A45', // 닫힌 책등 색 (디자인)
+      spine: '#1F7A45',
       en: 'Books',
       title: '도서사업',
       desc: '매장은 누구나 편하게 머무는 문화 쉼터, 온라인몰은 편리하게 지식과 문화 콘텐츠를 만나는 곳입니다.',
-      image: { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_bookstore,_Seoul.jpg?width=1200', alt: '도서사업 사진' }, // 위키미디어 (픽스)
+      image: { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_bookstore,_Seoul.jpg?width=1200', alt: '도서사업 사진' },
     },
     {
       no: '02',
-      spine: 'linear-gradient(135deg, #5BA829, #1F7A45)', // 닫힌 책등 색 (디자인)
+      spine: 'linear-gradient(135deg, #5BA829, #1F7A45)',
       en: 'Hottracks · 문보장',
       title: '문구·음반 유통',
       desc: '핫트랙스와 문보장에서 문구, 기프트, 음반 등 일상의 취향을 만납니다.',
@@ -80,7 +69,7 @@ export const business = {
     },
     {
       no: '03',
-      spine: 'radial-gradient(circle at 70% 30%, #2F8F5B, #0E1A14 70%)', // 닫힌 책등 색 (디자인)
+      spine: 'radial-gradient(circle at 70% 30%, #2F8F5B, #0E1A14 70%)',
       en: 'eBook · sam',
       title: '전자책',
       desc: "국내 최초 전자책 구독서비스 'sam'부터 오디오북, 전자도서관까지 스마트한 독서를 이끕니다.",
@@ -88,7 +77,7 @@ export const business = {
     },
     {
       no: '04',
-      spine: 'radial-gradient(circle at 30% 40%, #4F6FA8, #13284C 75%)', // 닫힌 책등 색 (디자인)
+      spine: 'radial-gradient(circle at 30% 40%, #4F6FA8, #13284C 75%)',
       en: 'Publishing · 북다',
       title: '출판',
       desc: "베스트셀러와 300여 종이 넘는 콘텐츠를 낸 경험으로 문화 전문 출판 브랜드 '북다'를 운영합니다.",
@@ -96,7 +85,7 @@ export const business = {
     },
     {
       no: '05',
-      spine: '#1B3A6B', // 닫힌 책등 색 (디자인)
+      spine: '#1B3A6B',
       en: 'Reading Tree',
       title: '독서 컨설팅',
       desc: '교보문고 리딩트리가 기업의 가치와 역량에 맞춘 독서 경영 컨설팅을 제공합니다.',
@@ -105,7 +94,6 @@ export const business = {
   ],
 }
 
-// 5. 서비스 (캐러셀)
 export const service = {
   eyebrow: 'SERVICE',
   title: ['서점에서 시작해,', '지식에서 문화로 넓어지는 경험'],
@@ -118,7 +106,7 @@ export const service = {
     {
       title: '교보아트스페이스',
       desc: "2015년 문을 연 '서점 속 예술공간', 누구나 무료로 관람",
-      image: { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_Book_Centre_entrance.JPG?width=1400', alt: '교보아트스페이스 사진' }, // 위키미디어 (픽스)
+      image: { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_Book_Centre_entrance.JPG?width=1400', alt: '교보아트스페이스 사진' },
     },
     {
       title: '강연 프로그램',
@@ -126,18 +114,17 @@ export const service = {
       image: { src: '', alt: '강연 프로그램 사진' },
     },
   ],
-  startIndex: 1, // 처음에 가운데 올 카드 (0부터 셈 → 교보아트스페이스)
+  startIndex: 1,
 }
 
-// 6. 사회공헌 (지그재그)
 export const csr = {
   eyebrow: 'SOCIAL CONTRIBUTION',
   title: '사회공헌',
   more: { label: '사회공헌 더 보기 →', href: '#' },
   rows: [
     {
-      art: ['손으로 쓰는', '한 줄의 힘'],   // 사진 대신 들어가는 글자 그림
-      tone: 'light', // 글자 그림 색: light(밝은 회색) · navy(남색)
+      art: ['손으로 쓰는', '한 줄의 힘'],
+      tone: 'light',
       caption: { title: '손글쓰기문화확산캠페인', sub: '손글씨 공모전' },
       heading: '손글씨의 가치를 다시 쓰다',
       text: '손글씨가 낯설고 어려운 시대, 교보문고는 손글씨 공모전을 통해 아름다운 손글씨 문화를 넓히고 있습니다.',
@@ -154,7 +141,6 @@ export const csr = {
   ],
 }
 
-// 7. 비전 (광화문글판)
 export const vision = {
   tag: 'VISION',
   en: 'Books & Beyond',
@@ -166,7 +152,6 @@ export const vision = {
   ],
 }
 
-// 8. 연혁 (가로 카드)
 export const history = {
   eyebrow: 'HISTORY',
   title: '회사 연혁',
@@ -181,12 +166,10 @@ export const history = {
   ],
 }
 
-// 9. 푸터 (메뉴는 위 menus를 같이 씀)
 export const footer = {
   familySite: 'FAMILY SITE',
   info: ['회사 정보 · 고객센터 · 이용약관 · 개인정보처리방침', '과제용 콘셉트 시안 · 교보문고 공식 사이트가 아닙니다'],
   copyright: '© 2026 과제용 시안',
-  // TODO: 작가명 · 라이선스는 각 위키미디어 파일 페이지에서 확인해 적기
   credits: '사진 출처: 위키미디어 커먼즈 · 광화문점(Kyobo_Book_Centre_-_Gwanghwamun_Branch.JPG) · 매장 입구(Kyobo_Book_Centre_entrance.JPG) · 매장 내부(Kyobo_bookstore,_Seoul.jpg)',
   top: 'TOP',
 }

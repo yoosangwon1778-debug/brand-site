@@ -24,7 +24,6 @@ import {
   footer,
 } from './data/content'
 
-// 섹션을 순서대로 조립 (문구는 모두 content.js에서 받음)
 const App = () => {
   return (
     <>

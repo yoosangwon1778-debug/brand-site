@@ -1,12 +1,11 @@
 .footer {
   position: relative;
-  padding: 64px 0 90px;   /* 아래 90px: 하단 고정 띠에 안 가리게 */
+  padding: 64px 0 90px;
   background-color: var(--dark);
   color: #9A9387;
   font-size: 13px;
 }
 
-/* 오른쪽 위 둥근 TOP 버튼 */
 .topBtn {
   position: absolute;
   right: 3vw;
@@ -19,10 +18,6 @@
   font-size: 12px;
   font-weight: 700;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
-}
-.topBtn:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
 }
 
 .f1 {
