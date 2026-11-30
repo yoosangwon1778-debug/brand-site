@@ -1,0 +1,95 @@
+.csr {
+  background-color: var(--paper);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+/* 2줄: 그림을 오른쪽으로 */
+.reverse .pic {
+  order: 2;
+}
+
+.pic {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  color: #fff;
+}
+
+/* 글자 그림 */
+.art {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  padding: 40px 40px 120px;
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.6;
+  text-align: center;
+}
+.art span {
+  display: block;
+}
+.light {
+  background-color: #EDEFEA;
+  color: var(--ink);
+}
+.navy {
+  background-color: var(--navy);
+  color: #fff;
+}
+
+.cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 26px 40px;
+  background-color: rgba(15, 15, 14, 0.72);
+}
+.cap b {
+  display: block;
+  font-size: 24px;
+}
+.cap small {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.txt {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 50px;
+}
+.txt h3 {
+  margin-bottom: 22px;
+  font-size: 30px;
+}
+.txt p {
+  max-width: 440px;
+  margin-bottom: 34px;
+  color: var(--ink-2);
+  font-size: 17px;
+}
+
+/* 모바일: 그림 → 글 순서로 1단 */
+@media (max-width: 900px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+  .reverse .pic {
+    order: 0;
+  }
+  .txt {
+    padding: 36px 4px 56px;
+  }
+  .art {
+    padding-bottom: 110px;
+    font-size: 20px;
+  }
+}

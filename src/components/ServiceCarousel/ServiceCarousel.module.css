@@ -1,0 +1,154 @@
+.service {
+  overflow: hidden;
+}
+
+.carousel {
+  position: relative;
+  height: 560px;
+  margin-top: 16px;
+}
+
+/* 카드: 가운데를 기준으로 겹쳐 두고 left · scale로 자리 바꾸기 */
+.card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 640px;
+  height: 480px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.45);
+  transform: translate(-50%, -50%) scale(0.82);
+  transition: left 0.6s, transform 0.6s;
+}
+.center {
+  z-index: 2;
+  transform: translate(-50%, -50%) scale(1);
+}
+.left {
+  left: 12%;
+}
+.right {
+  left: 88%;
+}
+
+/* 오른쪽 위 초록 태그 */
+.tag {
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 200px;
+  height: 190px;
+  background-color: var(--green);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+}
+.tag::after {
+  content: "↗";
+  position: absolute;
+  right: 16px;
+  top: 12px;
+  font-size: 14px;
+}
+
+/* 아래 설명 띠 */
+.desc {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  padding: 22px 28px;
+  background-color: rgba(14, 20, 16, 0.72);
+  color: #fff;
+  font-size: 14px;
+}
+.desc b {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 20px;
+}
+
+/* 양옆 카드는 태그 · 설명 숨김 */
+.left .tag,
+.right .tag,
+.left .desc,
+.right .desc {
+  display: none;
+}
+
+/* 원형 화살표 버튼 */
+.navBtn {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  font-size: 22px;
+  transform: translateY(-50%);
+}
+.navBtn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.prev {
+  left: calc(50% - 360px);
+}
+.next {
+  left: calc(50% + 292px);
+}
+
+/* 점 3개 */
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+.dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--ink-2);
+}
+.dots .on {
+  outline: 2px solid var(--ink);
+  outline-offset: 5px;
+}
+
+/* 모바일: 가운데 카드만 */
+@media (max-width: 900px) {
+  .carousel {
+    height: 380px;
+  }
+  .card {
+    width: 86vw;
+    height: 320px;
+  }
+  .left,
+  .right {
+    display: none;
+  }
+  .tag {
+    width: 120px;
+    height: 110px;
+    font-size: 16px;
+  }
+  .navBtn {
+    width: 48px;
+    height: 48px;
+  }
+  .prev {
+    left: 12px;
+  }
+  .next {
+    left: auto;
+    right: 12px;
+  }
+}

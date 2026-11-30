@@ -41,3 +41,14 @@ img {
 section {
   padding: var(--section-y) 0;
 }
+
+/* 모션 줄이기를 켠 사용자: 움직임 끄기 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

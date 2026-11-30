@@ -1,0 +1,18 @@
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--ink-2);
+}
+.eyebrow::before {
+    content: "";
+    width: 4px;
+    height: 18px;
+    background-color: var(--accent);
+}
+.light {
+    color: #fff;
+}

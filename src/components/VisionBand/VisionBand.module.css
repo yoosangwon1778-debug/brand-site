@@ -1,0 +1,147 @@
+.band {
+  position: relative;
+  padding: 110px 0 120px;
+  overflow: hidden;
+  background-color: var(--night);
+  color: #fff;
+  text-align: center;
+}
+
+/* 달 */
+.moon {
+  position: absolute;
+  left: 18%;
+  top: 36px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: #E9C46A;
+  opacity: 0.6;
+}
+
+/* 야경 건물: 불 켜진 창은 점 무늬 배경 */
+.skyline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 70%;
+  padding: 0 3vw;
+  opacity: 0.9;
+}
+.skyline span {
+  flex: 1;
+  background: #16284A radial-gradient(circle, rgba(242, 214, 128, 0.65) 1.5px, transparent 2px) 0 0 / 18px 22px;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* 글판 */
+.board {
+  position: relative;
+  max-width: 1040px;
+  margin: 0 auto 44px;
+  padding: 72px 56px 60px;
+  border: 12px solid var(--board-frame);
+  outline: 2px solid rgba(255, 255, 255, 0.18);
+  outline-offset: 8px;
+  background-color: var(--board);
+  color: var(--ink);
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.7);
+}
+/* 위쪽 걸이 2개 */
+.board::before,
+.board::after {
+  content: "";
+  position: absolute;
+  top: -34px;
+  width: 6px;
+  height: 22px;
+  background-color: #3A4D6E;
+}
+.board::before {
+  left: 22%;
+}
+.board::after {
+  right: 22%;
+}
+
+.tag {
+  position: absolute;
+  left: 28px;
+  top: 22px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.en {
+  color: var(--green);
+  font-family: var(--serif);
+  font-size: clamp(40px, 4.4vw, 80px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.title {
+  margin-top: 18px;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: clamp(22px, 2vw, 34px);
+  font-weight: 600;
+}
+
+/* 핵심가치 3개 */
+.values {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  padding-top: 26px;
+  border-top: 1px solid #D8D3C4;
+}
+.values li {
+  padding: 0 30px;
+  border-left: 1px solid #CFC9B8;
+  color: var(--ink-2);
+  font-size: 17px;
+  font-weight: 700;
+}
+.values li:first-child {
+  border: 0;
+}
+
+.btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .band {
+    padding: 80px 0;
+  }
+  .moon {
+    display: none;
+  }
+  .board {
+    padding: 56px 18px 36px;
+    border-width: 8px;
+  }
+  .tag {
+    left: 16px;
+    top: 14px;
+  }
+  .values li {
+    padding: 0 12px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,112 @@
+/* 히어로 위에 떠 있는 고정 헤더 */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent);
+  transition: background-color 0.3s;
+}
+.solid {
+  background: var(--dark);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 92px;
+}
+
+.nav {
+  display: flex;
+  gap: 44px;
+  margin: 0 auto;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+}
+.nav a {
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+}
+.nav a:hover,
+.nav a:focus-visible {
+  border-color: #fff;
+}
+
+.util {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: #fff;
+  font-size: 12px;
+}
+
+/* 햄버거: 줄 3개 (줄은 26px, 누르는 영역은 44×44px) */
+.burger {
+  display: grid;
+  place-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  margin: 0 -9px;   /* 영역만 넓히고 보이는 위치는 그대로 */
+}
+.burger span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background-color: #fff;
+  transition: transform 0.3s, opacity 0.3s;
+}
+.burger:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+/* 열리면 X 모양 */
+.burgerOpen span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.burgerOpen span:nth-child(2) {
+  opacity: 0;
+}
+.burgerOpen span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 900px) {
+  .inner {
+    height: 64px;
+  }
+  .nav,
+  .lang {
+    display: none;
+  }
+  .util {
+    margin-left: auto;
+  }
+
+  /* 모바일 메뉴: 헤더 바로 아래로 펼쳐지는 세로 목록 */
+  .nav.navOpen {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 8px var(--gutter) 20px;
+    background-color: var(--dark);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .nav.navOpen a {
+    padding: 14px 0;   /* 누르는 영역 높이 넉넉하게 */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 16px;
+  }
+  .nav.navOpen a:last-child {
+    border-bottom: 0;
+  }
+}

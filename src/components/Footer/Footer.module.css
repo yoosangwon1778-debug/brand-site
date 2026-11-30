@@ -1,0 +1,76 @@
+.footer {
+  position: relative;
+  padding: 64px 0 90px;   /* 아래 90px: 하단 고정 띠에 안 가리게 */
+  background-color: var(--dark);
+  color: #9A9387;
+  font-size: 13px;
+}
+
+/* 오른쪽 위 둥근 TOP 버튼 */
+.topBtn {
+  position: absolute;
+  right: 3vw;
+  top: -30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+.topBtn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.f1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.family {
+  display: flex;
+  justify-content: space-between;
+  width: 240px;
+  padding: 10px 16px;
+  border: 1px solid #3A3833;
+  border-radius: 6px;
+  color: #CFC8B9;
+}
+
+.fnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin: 40px 0 28px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #2C2A26;
+  color: #F2ECDF;
+  font-weight: 700;
+}
+
+.f3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+.f3 span {
+  display: block;
+}
+
+.credits {
+  margin-top: 28px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .fnav {
+    gap: 16px 24px;
+  }
+}
