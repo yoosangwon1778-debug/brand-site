@@ -3,13 +3,14 @@ import styles from './ServiceCarousel.module.css'
 import Container from '../common/Container'
 import SectionHead from '../common/SectionHead'
 import ImageSlot from '../common/ImageSlot'
+import FadeUp from '../common/FadeUp'
 
-// 가운데 카드 크게 + 양옆 카드 작게, 3장 순환
-const ServiceCarousel = ({ eyebrow, title, cards, startIndex = 0 }) => {
+const pad = (n) => String(n).padStart(2, '0')
+
+const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) => {
   const total = cards.length
   const [current, setCurrent] = useState(startIndex)
 
-  // 지금 카드와의 거리로 자리 정하기: 0 가운데 / 1 오른쪽 / 나머지 왼쪽
   const placeOf = (i) => {
     const d = (i - current + total) % total
     if (d === 0) return styles.center
@@ -23,15 +24,16 @@ const ServiceCarousel = ({ eyebrow, title, cards, startIndex = 0 }) => {
         <SectionHead eyebrow={eyebrow} title={title} />
       </Container>
 
-      <div className={styles.carousel}>
+      <FadeUp className={styles.carousel}>
         {cards.map((card, i) => (
           <div
             key={card.title}
             className={`${styles.card} ${placeOf(i)}`}
             aria-hidden={i !== current}
+            onClick={i !== current ? () => setCurrent(i) : undefined}
           >
             <ImageSlot src={card.image.src} alt={card.image.alt} />
-            <span className={styles.tag}>{card.title}</span>
+            <span className={styles.tag}>{tagLabel} {pad(i + 1)}</span>
             <div className={styles.desc}>
               <b>{card.title}</b>
               {card.desc}
@@ -54,7 +56,7 @@ const ServiceCarousel = ({ eyebrow, title, cards, startIndex = 0 }) => {
         >
           →
         </button>
-      </div>
+      </FadeUp>
 
       <div className={styles.dots} aria-hidden="true">
         {cards.map((card, i) => (

@@ -3,8 +3,8 @@ import styles from './BusinessAccordion.module.css'
 import Container from '../common/Container'
 import SectionHead from '../common/SectionHead'
 import ImageSlot from '../common/ImageSlot'
+import FadeUp from '../common/FadeUp'
 
-// 책장: 선반에 꽂힌 책등 5권. hover · click · 키보드 포커스로 한 권만 꺼내져 펼쳐짐
 const BusinessAccordion = ({ eyebrow, title, more, items }) => {
   const [open, setOpen] = useState(0)
 
@@ -19,7 +19,7 @@ const BusinessAccordion = ({ eyebrow, title, more, items }) => {
     <section className={styles.biz} id="biz">
       <Container>
         <SectionHead eyebrow={eyebrow} title={title} more={more} />
-        <div className={styles.shelf}>
+        <FadeUp className={styles.shelf}>
           {items.map((item, i) => {
             const isOpen = i === open
             return (
@@ -40,13 +40,17 @@ const BusinessAccordion = ({ eyebrow, title, more, items }) => {
                 <span className={styles.no}>{item.no}</span>
                 <div className={styles.txt}>
                   <small>{item.en}</small>
-                  <h3>{item.title}</h3>
+                  <h3>
+                    {item.title.split(' ').map((word) => (
+                      <span key={word}>{word}</span>
+                    ))}
+                  </h3>
                   <p>{item.desc}</p>
                 </div>
               </div>
             )
           })}
-        </div>
+        </FadeUp>
       </Container>
     </section>
   )

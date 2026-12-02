@@ -10,6 +10,10 @@ lerna-debug.log*
 node_modules
 reference
 CLAUDE.md
+screenshots
+kyobo-landing-src.zip
+배우지 않은 표현.txt
+찾아야 할 이미지 목록.txt
 dist
 dist-ssr
 *.local

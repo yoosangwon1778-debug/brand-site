@@ -1,15 +1,28 @@
-/* 히어로 위에 떠 있는 고정 헤더 */
 .header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 20;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent);
-  transition: background-color 0.3s;
+  background: transparent;
 }
-.solid {
-  background: var(--dark);
+.header::before,
+.header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.header::before {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent);
+}
+.header::after {
+  background-color: var(--dark);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.solid::after {
+  opacity: 1;
 }
 
 .inner {
@@ -41,17 +54,16 @@
   align-items: center;
   gap: 24px;
   color: #fff;
-  font-size: 12px;
+  font-size: 13px;
 }
 
-/* 햄버거: 줄 3개 (줄은 26px, 누르는 영역은 44×44px) */
 .burger {
   display: grid;
   place-content: center;
   gap: 5px;
   width: 44px;
   height: 44px;
-  margin: 0 -9px;   /* 영역만 넓히고 보이는 위치는 그대로 */
+  margin: 0 -9px;
 }
 .burger span {
   display: block;
@@ -64,7 +76,6 @@
   outline: 2px solid #fff;
   outline-offset: -4px;
 }
-/* 열리면 X 모양 */
 .burgerOpen span:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
@@ -87,7 +98,6 @@
     margin-left: auto;
   }
 
-  /* 모바일 메뉴: 헤더 바로 아래로 펼쳐지는 세로 목록 */
   .nav.navOpen {
     position: absolute;
     top: 64px;
@@ -102,7 +112,7 @@
     border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
   .nav.navOpen a {
-    padding: 14px 0;   /* 누르는 영역 높이 넉넉하게 */
+    padding: 14px 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     font-size: 16px;
   }

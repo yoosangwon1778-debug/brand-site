@@ -2,18 +2,16 @@
   background-color: var(--paper);
 }
 
-/* 선반: 아래 14px 회녹색 띠 */
 .shelf {
   display: flex;
   align-items: flex-end;
   gap: 10px;
   height: 560px;
   padding: 0 12px;
-  border-bottom: 14px solid #C9D1C6;
+  border-bottom: 14px solid var(--line-strong);
   box-shadow: 0 10px 0 -4px #AEB8AA;
 }
 
-/* 닫힌 책등 (색은 content.js의 spine) */
 .item {
   position: relative;
   flex: 0 0 112px;
@@ -36,7 +34,6 @@
   outline-offset: 3px;
 }
 
-/* 책등 위쪽 가로 띠 2줄 */
 .item::before {
   content: "";
   position: absolute;
@@ -49,18 +46,16 @@
   border-bottom: 2px solid rgba(255, 255, 255, 0.55);
   transition: opacity 0.3s;
 }
-/* 열린 카드 아래쪽 어두운 막 (글자 읽기용) */
 .item::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.05) 60%);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent 45%);
   opacity: 0;
   transition: opacity 0.4s;
 }
 
-/* 사진(또는 회색 상자): 닫혀 있으면 숨기고 책등 색을 보여 줌 */
 .photo {
   opacity: 0;
   transition: opacity 0.4s;
@@ -80,7 +75,6 @@
   text-align: center;
 }
 
-/* 제목 세로쓰기 */
 .txt {
   position: absolute;
   left: 0;
@@ -99,11 +93,16 @@
 }
 .txt h3 {
   font-size: 24px;
-  letter-spacing: 0.12em;
+  letter-spacing: 2px;
   white-space: nowrap;
 }
+.txt h3 span + span {
+  margin-top: 0.6em;
+}
+.open .txt h3 span + span {
+  margin: 0 0 0 0.3em;
+}
 
-/* 열린 카드: 남은 폭을 차지하고 위로 꺼내짐 */
 .item.open {
   flex: 1;
   height: 100%;
@@ -113,6 +112,12 @@
 }
 .open::before {
   opacity: 0;
+}
+
+@media (hover: hover) and (min-width: 901px) {
+  .item:not(.open):hover {
+    transform: translateY(-12px);
+  }
 }
 .open::after,
 .open .photo {
@@ -137,7 +142,7 @@
 }
 .open .txt small {
   display: block;
-  font-size: 12px;
+  font-size: 13px;
   opacity: 0.8;
 }
 .open .txt h3 {
@@ -149,10 +154,10 @@
 .open .txt p {
   display: block;
   color: rgba(255, 255, 255, 0.88);
-  font-size: 14px;
+  font-size: 15px;
+  font-weight: 500;
 }
 
-/* 모바일: 세로로 쌓인 72px 막대, 연 항목만 300px */
 @media (max-width: 900px) {
   .shelf {
     flex-direction: column;
@@ -194,6 +199,9 @@
   .txt h3 {
     font-size: 20px;
     letter-spacing: 0;
+  }
+  .txt h3 span + span {
+    margin: 0 0 0 0.3em;
   }
   .no {
     display: none;

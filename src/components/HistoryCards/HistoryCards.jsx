@@ -1,17 +1,51 @@
-import React from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import styles from './HistoryCards.module.css'
 import Container from '../common/Container'
 import SectionHead from '../common/SectionHead'
+import FadeUp from '../common/FadeUp'
 
-// 연도 카드가 오른쪽 화면 밖까지 이어지는 가로 줄 (모바일은 가로 스크롤)
 const HistoryCards = ({ eyebrow, title, more, items }) => {
+  const rowRef = useRef(null)
+  const [bar, setBar] = useState({ left: 0, width: 100, atStart: true, atEnd: false })
+
+  useEffect(() => {
+    const row = rowRef.current
+    const update = () => {
+      const { scrollLeft, scrollWidth, clientWidth } = row
+      setBar({
+        left: (scrollLeft / scrollWidth) * 100,
+        width: (clientWidth / scrollWidth) * 100,
+        atStart: scrollLeft <= 1,
+        atEnd: scrollLeft + clientWidth >= scrollWidth - 1,
+      })
+    }
+    update()
+    row.addEventListener('scroll', update)
+    window.addEventListener('resize', update)
+    return () => {
+      row.removeEventListener('scroll', update)
+      window.removeEventListener('resize', update)
+    }
+  }, [])
+
+  const move = (dir) => {
+    const row = rowRef.current
+    const card = row.querySelector('li')
+    const step = card.offsetWidth + parseFloat(getComputedStyle(row).columnGap)
+    row.scrollBy({ left: dir * step })
+  }
+
   return (
     <section className={styles.history} id="history">
       <Container>
         <SectionHead eyebrow={eyebrow} title={title} more={more} />
-        {/* tabIndex: 키보드로도 이 줄에 와서 ← → 키로 스크롤 */}
-        <ol className={styles.row} tabIndex={0} aria-label="회사 연혁, 옆으로 스크롤해서 더 보기">
-
+        <FadeUp>
+        <ol
+          ref={rowRef}
+          className={styles.row}
+          tabIndex={0}
+          aria-label="회사 연혁, 옆으로 스크롤해서 더 보기"
+        >
           {items.map((item) => (
             <li key={item.year} className={styles.card} style={{ backgroundColor: item.color }}>
               <small className={styles.year}>{item.year}</small>
@@ -24,6 +58,31 @@ const HistoryCards = ({ eyebrow, title, more, items }) => {
             </li>
           ))}
         </ol>
+
+        <div className={styles.ctrl}>
+          <span className={styles.bar} aria-hidden="true">
+            <i style={{ left: `${bar.left}%`, width: `${bar.width}%` }}></i>
+          </span>
+          <button
+            className={styles.navBtn}
+            type="button"
+            aria-label="이전 연혁"
+            disabled={bar.atStart}
+            onClick={() => move(-1)}
+          >
+            ←
+          </button>
+          <button
+            className={styles.navBtn}
+            type="button"
+            aria-label="다음 연혁"
+            disabled={bar.atEnd}
+            onClick={() => move(1)}
+          >
+            →
+          </button>
+        </div>
+        </FadeUp>
       </Container>
     </section>
   )

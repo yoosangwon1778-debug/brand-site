@@ -6,7 +6,7 @@
   z-index: 30;
   padding: 6px 12px;
   background-color: rgba(20, 19, 17, 0.92);
-  color: #EDE6D6;
+  color: var(--on-dark);
   font-size: 12px;
   text-align: center;
 }

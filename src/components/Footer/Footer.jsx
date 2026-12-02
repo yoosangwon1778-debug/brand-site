@@ -34,7 +34,11 @@ const Footer = ({ logo, menus, familySite, info, copyright, credits, top }) => {
           </p>
           <p>{copyright}</p>
         </div>
-        <p className={styles.credits}>{credits}</p>
+        <p className={styles.credits}>
+          {credits.map((line) => (
+            <span key={line}>{line}</span>
+          ))}
+        </p>
       </Container>
     </footer>
   )

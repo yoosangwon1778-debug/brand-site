@@ -3,12 +3,17 @@ import styles from './AboutStats.module.css'
 import Container from '../common/Container'
 import Eyebrow from '../common/Eyebrow'
 import Button from '../common/Button'
+import FadeUp from '../common/FadeUp'
+import CountUp from './CountUp'
+import useInView from '../../hooks/useInView'
 
 const AboutStats = ({ eyebrow, title, button, paragraphs, stats, note }) => {
+  const [statsRef, statsInView] = useInView()
+
   return (
     <section className={styles.about} id="about">
       <Container>
-        <div className={styles.top}>
+        <FadeUp className={styles.top}>
           <div>
             <Eyebrow>{eyebrow}</Eyebrow>
             <h2 className={styles.title}>
@@ -23,18 +28,25 @@ const AboutStats = ({ eyebrow, title, button, paragraphs, stats, note }) => {
               <p key={p}>{p}</p>
             ))}
           </div>
-        </div>
+        </FadeUp>
 
-        <ul className={styles.stats}>
-          {stats.map((stat) => (
+        <ul ref={statsRef} className={`fadeUp${statsInView ? ' inView' : ''} ${styles.stats}`}>
+          {stats.map((stat) => {
+            const to = Number(stat.number)
+            const from = to === 1980 ? 1900 : 0
+            return (
             <li key={stat.label} className={styles.stat}>
               <b className={styles.number}>
-                {stat.number}
+                <span aria-hidden="true">
+                  <CountUp from={from} to={to} start={statsInView} />
+                </span>
+                <span className={styles.srOnly}>{stat.number}</span>
                 {stat.unit && <small>{stat.unit}</small>}
               </b>
               <span className={styles.label}>{stat.label}</span>
             </li>
-          ))}
+            )
+          })}
         </ul>
         <p className={styles.note}>{note}</p>
       </Container>

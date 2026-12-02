@@ -16,15 +16,16 @@
 }
 
 .text {
+  max-width: 590px;
   margin-top: 40px;
-  color: var(--ink-2);
+  color: var(--text-body);
   font-size: 16px;
+  line-height: 1.75;
 }
 .text p + p {
   margin-top: 1.7em;
 }
 
-/* 숫자 4개 */
 .stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -40,6 +41,15 @@
   font-size: 56px;
   font-weight: 700;
   line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 .number small {
   margin-left: 6px;
@@ -48,15 +58,17 @@
 }
 .label {
   display: block;
+  max-width: 230px;
   margin-top: 14px;
-  color: var(--ink-2);
+  color: var(--text-caption);
   font-size: 14px;
+  text-wrap: balance;
 }
 
 .note {
   margin-top: 20px;
-  color: var(--ink-2);
-  font-size: 12px;
+  color: var(--text-caption);
+  font-size: 14px;
   text-align: right;
 }
 

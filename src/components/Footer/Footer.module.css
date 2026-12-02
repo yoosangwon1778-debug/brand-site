@@ -1,12 +1,11 @@
 .footer {
   position: relative;
-  padding: 64px 0 90px;   /* 아래 90px: 하단 고정 띠에 안 가리게 */
+  padding: 64px 0 90px;
   background-color: var(--dark);
-  color: #9A9387;
+  color: var(--on-dark-2);
   font-size: 13px;
 }
 
-/* 오른쪽 위 둥근 TOP 버튼 */
 .topBtn {
   position: absolute;
   right: 3vw;
@@ -19,6 +18,11 @@
   font-size: 12px;
   font-weight: 700;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.topBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 .topBtn:focus-visible {
   outline: 3px solid var(--accent);
@@ -37,9 +41,9 @@
   justify-content: space-between;
   width: 240px;
   padding: 10px 16px;
-  border: 1px solid #3A3833;
+  border: 1px solid var(--on-dark-line);
   border-radius: 6px;
-  color: #CFC8B9;
+  color: var(--on-dark);
 }
 
 .fnav {
@@ -48,9 +52,15 @@
   gap: 40px;
   margin: 40px 0 28px;
   padding-bottom: 28px;
-  border-bottom: 1px solid #2C2A26;
-  color: #F2ECDF;
+  border-bottom: 1px solid var(--on-dark-line);
+  color: var(--on-dark);
   font-weight: 700;
+}
+.fnav a {
+  transition: color 0.2s;
+}
+.fnav a:hover {
+  color: #B8D7B8;
 }
 
 .f3 {
@@ -65,8 +75,11 @@
 
 .credits {
   margin-top: 28px;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.8;
+}
+.credits span {
+  display: block;
 }
 
 @media (max-width: 900px) {

@@ -1,13 +1,13 @@
 import React from 'react'
 import styles from './SectionHead.module.css'
 import Eyebrow from './Eyebrow'
-
+import FadeUp from './FadeUp'
 
 const SectionHead = ({ eyebrow, title, more }) => {
   const lines = Array.isArray(title) ? title : [title]
 
   return (
-    <div className={styles.head}>
+    <FadeUp className={styles.head}>
       <div>
         <Eyebrow>{eyebrow}</Eyebrow>
         <h2 className={styles.title}>
@@ -19,7 +19,7 @@ const SectionHead = ({ eyebrow, title, more }) => {
       {more && (
         <a className={styles.more} href={more.href}>{more.label}</a>
       )}
-    </div>
+    </FadeUp>
   )
 }
 

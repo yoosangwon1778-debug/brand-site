@@ -6,17 +6,30 @@ import ImageSlot from '../common/ImageSlot'
 
 const pad = (n) => String(n).padStart(2, '0')
 
+const Icon = ({ name }) => {
+  const paths = {
+    pause: 'M6 4v8M10 4v8',
+    play: 'M5 3.5v9l7-4.5z',
+    prev: 'M10 3 5 8l5 5',
+    next: 'M6 3l5 5-5 5',
+  }
+  return (
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"
+      strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d={paths[name]} />
+    </svg>
+  )
+}
+
 const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
   const total = slides.length
   const [index, setIndex] = useState(0)
-  // 모션 줄이기를 켠 사용자는 자동 슬라이드를 멈춘 채로 시작
   const [playing, setPlaying] = useState(
     () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches
   )
 
   const go = (n) => setIndex((n + total) % total)
 
-  // 5초마다 다음 장. 버튼으로 넘기면 index가 바뀌어 타이머도 처음부터
   useEffect(() => {
     if (!playing) return
     const id = setTimeout(() => setIndex((i) => (i + 1) % total), 5000)
@@ -66,13 +79,13 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
               aria-label={playing ? '일시정지' : '재생'}
               onClick={() => setPlaying(!playing)}
             >
-              {playing ? '❚❚' : '▶'}
+              <Icon name={playing ? 'pause' : 'play'} />
             </button>
             <button className={styles.circle} type="button" aria-label="이전" onClick={() => go(index - 1)}>
-              ‹
+              <Icon name="prev" />
             </button>
             <button className={styles.circle} type="button" aria-label="다음" onClick={() => go(index + 1)}>
-              ›
+              <Icon name="next" />
             </button>
             <span className={styles.scroll}>{scroll}</span>
           </div>

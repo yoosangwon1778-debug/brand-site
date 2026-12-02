@@ -9,7 +9,6 @@
   white-space: nowrap;
 }
 
-/* 연두 막대 + box-shadow로 그린 흰 막대 */
 .mark {
   width: 12px;
   height: 22px;

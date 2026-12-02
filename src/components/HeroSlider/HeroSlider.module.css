@@ -1,15 +1,15 @@
 .hero {
   position: relative;
-  height: 960px;
-  max-height: 100vh;
+  height: 100vh;
+  height: 100svh;
   min-height: 640px;
+  max-height: 1200px;
   padding: 0;
   overflow: hidden;
   background-color: var(--dark);
   color: #fff;
 }
 
-/* 슬라이드: 겹쳐 두고 opacity로 페이드 */
 .slide {
   position: absolute;
   inset: 0;
@@ -19,12 +19,14 @@
 .on {
   opacity: 1;
 }
-/* 글자가 잘 읽히게 왼쪽 → 오른쪽 어두운 막 */
 .slide::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(10, 10, 9, 0.78), rgba(10, 10, 9, 0.35));
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.45) 45%, rgba(0, 0, 0, 0.15) 100%);
+}
+.slide img {
+  object-position: center 70%;
 }
 
 .copy {
@@ -44,11 +46,11 @@
   display: block;
 }
 .desc {
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.85);
   font-size: 17px;
+  line-height: 1.7;
 }
 
-/* 아래 조작 줄 */
 .ctrl {
   position: absolute;
   left: 0;
@@ -87,11 +89,15 @@
 .circle {
   display: grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
+  width: 44px;
+  height: 44px;
   border: 1.5px solid rgba(255, 255, 255, 0.6);
   border-radius: 50%;
-  font-size: 12px;
+  font-size: 14px;
+}
+.circle svg {
+  width: 16px;
+  height: 16px;
 }
 .circle:hover,
 .circle:focus-visible {
@@ -99,7 +105,7 @@
 }
 .scroll {
   margin-left: auto;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.1em;
 }

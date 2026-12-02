@@ -10,14 +10,12 @@
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
-/* 기본: 검은 테두리 */
 .outline:hover,
 .outline:focus-visible {
   background-color: var(--ink);
   color: #fff;
 }
 
-/* 흰 바탕 (어두운 배경 위) */
 .white {
   background-color: #fff;
   border-color: #fff;
@@ -30,7 +28,6 @@
   color: #fff;
 }
 
-/* 흰 테두리 (어두운 배경 위) */
 .outlineLight {
   border-color: #fff;
   color: #fff;
