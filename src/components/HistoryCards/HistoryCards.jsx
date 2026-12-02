@@ -48,6 +48,8 @@ const HistoryCards = ({ eyebrow, title, more, items }) => {
         >
           {items.map((item) => (
             <li key={item.year} className={styles.card} style={{ backgroundColor: item.color }}>
+              {item.image && <img className={styles.bg} src={item.image} alt="" />}
+              <span className={styles.tint} style={{ backgroundColor: item.color }} aria-hidden="true"></span>
               <small className={styles.year}>{item.year}</small>
               <b className={styles.title}>
                 {item.title.map((line) => (

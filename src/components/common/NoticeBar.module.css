@@ -10,3 +10,12 @@
   font-size: 12px;
   text-align: center;
 }
+@media (max-width: 900px) {
+  .notice {
+    position: static;
+    padding: 10px 20px 14px;
+    background-color: var(--dark);
+    color: var(--on-dark-2);
+    font-size: 11px;
+  }
+}

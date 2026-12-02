@@ -31,13 +31,28 @@
 .art span {
   display: block;
 }
+.art::before {
+  content: '\201C';
+  display: block;
+  margin-bottom: -8px;
+  font-size: 2.6em;
+  line-height: 1;
+  color: var(--accent);
+}
 .light {
-  background-color: #fff;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 39px, rgba(31, 122, 69, 0.08) 39px 40px),
+    var(--board);
   color: var(--ink);
 }
 .navy {
-  background-color: var(--navy);
+  background:
+    radial-gradient(circle at 80% 20%, rgba(91, 168, 41, 0.25), transparent 55%),
+    var(--navy);
   color: #fff;
+}
+.navy::before {
+  color: var(--vision-lime);
 }
 
 .cap {
@@ -86,11 +101,19 @@
   .reverse .pic {
     order: 0;
   }
-  .txt {
+  .txt,
+  .reverse .txt {
     padding: 36px 4px 56px;
   }
+  .pic {
+    aspect-ratio: 4 / 3;
+  }
   .art {
-    padding-bottom: 110px;
+    padding: 24px 24px 110px;
     font-size: 20px;
+  }
+  .art::before {
+    margin-bottom: -4px;
+    font-size: 1.8em;
   }
 }

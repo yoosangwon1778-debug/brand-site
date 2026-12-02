@@ -22,9 +22,9 @@ export const hero = {
     '소중한 꿈을 이뤄갈 수 있도록 돕습니다.',
   ],
   slides: [
-    { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_Book_Centre_-_Gwanghwamun_Branch.JPG?width=1920', alt: '교보문고 광화문점' },
-    { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_bookstore,_Seoul.jpg?width=1920', alt: '교보문고 매장 내부' },
-    { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_Book_Centre_entrance.JPG?width=1920', alt: '교보문고 매장 입구' },
+    { src: '/images/hero/hero-slide1_recommended.jpg', alt: '책을 고르는 손님이 있는 서점' },
+    { src: '/images/hero/hero-slide2_recommended.jpg', alt: '어두운 톤의 모던한 서가 통로' },
+    { src: '/images/hero/hero-slide3_recommended.jpg', alt: '밝고 넓은 현대식 도서 공간' },
   ],
   scroll: 'SCROLL ↓',
 }
@@ -57,7 +57,7 @@ export const business = {
       en: 'Books',
       title: '도서사업',
       desc: '매장은 누구나 편하게 머무는 문화 쉼터, 온라인몰은 편리하게 지식과 문화 콘텐츠를 만나는 곳입니다.',
-      image: { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_bookstore,_Seoul.jpg?width=1200', alt: '도서사업 사진' },
+      image: { src: '/images/business/biz-01_recommended.jpg', alt: '교보문고 서울 매장 내부' },
     },
     {
       no: '02',
@@ -107,7 +107,7 @@ export const service = {
     {
       title: '교보아트스페이스',
       desc: "2015년 문을 연 '서점 속 예술공간', 누구나 무료로 관람",
-      image: { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kyobo_Book_Centre_entrance.JPG?width=1400', alt: '교보아트스페이스 사진' },
+      image: { src: '/images/service/service-02_recommended.jpg', alt: '흰 벽 갤러리를 둘러보는 관람객' },
     },
     {
       title: '강연 프로그램',
@@ -158,12 +158,12 @@ export const history = {
   title: '회사 연혁',
   more: { label: '연혁 전체 보기 →', href: '#' },
   items: [
-    { year: '1980', title: ['광화문에', '서점을 열다'], memo: '"사람은 책을 만들고 책은 사람을 만든다"', color: '#1F7A45' },
-    { year: '2013', title: ['국내 최초', 'eBook 회원제', "서비스 'sam'"], memo: '2월 시행', color: '#1B3A6B' },
-    { year: '2015', title: ['광화문점 리뉴얼,', '교보아트스페이스', '개관'], memo: '11월 카우리 테이블 설치', color: '#267F52' },
-    { year: '2020', title: ['창립', '40주년'], memo: '9월 eBook 단말기 sam 7.8 출시', color: '#3D4A5C' },
-    { year: '2023', title: ['교보문고·', '교보핫트랙스', '법인 통합'], memo: '7월', color: '#4E7A26' },
-    { year: '2026', title: ['수원점 오픈'], memo: '7월 · KCSI 대형서점·온라인서점 동시 1위', color: '#1F7A45' },
+    { year: '1980', title: ['광화문에', '서점을 열다'], memo: '"사람은 책을 만들고 책은 사람을 만든다"', color: '#1F7A45', image: '/images/history/history-1980_recommended.jpg' },
+    { year: '2013', title: ['국내 최초', 'eBook 회원제', "서비스 'sam'"], memo: '2월 시행', color: '#1B3A6B', image: '/images/history/history-2013_recommended.jpg' },
+    { year: '2015', title: ['광화문점 리뉴얼,', '교보아트스페이스', '개관'], memo: '11월 카우리 테이블 설치', color: '#1F7A45', image: '/images/history/history-2015_recommended.jpg' },
+    { year: '2020', title: ['창립', '40주년'], memo: '9월 eBook 단말기 sam 7.8 출시', color: '#1B3A6B', image: '/images/history/history-2020_recommended.jpg' },
+    { year: '2023', title: ['교보문고·', '교보핫트랙스', '법인 통합'], memo: '7월', color: '#1F7A45', image: '/images/history/history-2023_recommended.jpg' },
+    { year: '2026', title: ['수원점 오픈'], memo: '7월 · KCSI 대형서점·온라인서점 동시 1위', color: '#1B3A6B', image: '/images/history/history-2026_recommended.jpg' },
   ],
 }
 
@@ -173,15 +173,16 @@ export const footer = {
   copyright: '© 2026 과제용 시안',
   credits: [
     '사진 출처',
-    '히어로 1 · 위키미디어 커먼즈 Kyobo_Book_Centre_-_Gwanghwamun_Branch.JPG · 작가 TODO · 라이선스 TODO',
-    '히어로 2, 비즈니스 01 · 위키미디어 커먼즈 Kyobo_bookstore,_Seoul.jpg · 작가 TODO · 라이선스 TODO',
-    '히어로 3, 서비스 02 · 위키미디어 커먼즈 Kyobo_Book_Centre_entrance.JPG · 작가 TODO · 라이선스 TODO',
+    '히어로 1·2·3 · Pexels · Pexels 라이선스',
+    '비즈니스 01 · 위키미디어 커먼즈 Kyobo_bookstore,_Seoul.jpg · 작가 Teemeah · CC BY-SA 4.0 · commons.wikimedia.org/wiki/File:Kyobo_bookstore,_Seoul.jpg',
     '비즈니스 02 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
     '비즈니스 03 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
     '비즈니스 04 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
     '비즈니스 05 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
     '서비스 01 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
+    '서비스 02 · Pexels · Pexels 라이선스',
     '서비스 03 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
+    '회사 연혁 1980~2026 · Pexels · Pexels 라이선스',
   ],
   top: 'TOP',
 }
