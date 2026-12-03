@@ -27,7 +27,13 @@ import {
 const App = () => {
   return (
     <>
-      <Header logo={logo} menus={menus} lang={lang} />
+      <Header
+        logo={logo}
+        menus={menus}
+        lang={lang}
+        menuButtons={vision.buttons}
+        copyright={footer.copyright}
+      />
       <main>
         <HeroSlider {...hero} />
         <AboutStats {...about} />

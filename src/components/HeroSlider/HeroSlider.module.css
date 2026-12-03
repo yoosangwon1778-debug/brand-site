@@ -110,20 +110,85 @@
   letter-spacing: 0.1em;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1279px) {
   .hero {
-    height: 640px;
+    height: 720px;
+    min-height: 0;
+    max-height: none;
   }
   .copy {
-    top: 30%;
+    top: 236px;
   }
-  .bar {
-    width: 60px;
+  .title {
+    margin: 16px 0 26px;
+    font-size: 46px;
+    line-height: 1.33;
+  }
+  .desc {
+    color: rgba(255, 255, 255, 0.88);
   }
   .ctrl {
-    bottom: 60px;
+    bottom: 48px;
+  }
+  .ctrlInner {
+    gap: 18px;
+  }
+  .count {
+    font-size: 20px;
+  }
+  .bar {
+    width: 200px;
+  }
+  .step {
+    margin-left: -8px;
   }
   .scroll {
     display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: 660px;
+  }
+  .slide::after {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.6) 45%, rgba(0, 0, 0, 0.7) 100%);
+  }
+  .copy {
+    top: 268px;
+  }
+  .title {
+    margin: 14px 0 20px;
+    font-size: 30px;
+    line-height: 1.4;
+  }
+  .desc {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .desc .line {
+    display: inline;
+  }
+  .desc .line + .line::before {
+    content: " ";
+  }
+  .ctrl {
+    bottom: 22px;
+  }
+  .ctrlInner {
+    gap: 16px;
+  }
+  .count {
+    font-size: 19px;
+  }
+  .bar {
+    width: 120px;
+  }
+  .step {
+    display: none;
+  }
+  .circle:not(.step) {
+    margin-left: auto;
+    border: 2px solid #fff;
   }
 }

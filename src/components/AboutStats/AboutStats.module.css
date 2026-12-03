@@ -72,17 +72,88 @@
   text-align: right;
 }
 
+@media (max-width: 1279px) {
+  .top {
+    gap: 40px;
+  }
+  .title {
+    margin: 18px 0 40px;
+    font-size: 38px;
+    line-height: 1.42;
+  }
+  .text {
+    margin-top: 36px;
+  }
+  .stats {
+    margin-top: 84px;
+  }
+  .stat {
+    padding-top: 24px;
+  }
+  .number {
+    font-size: 44px;
+  }
+  .number small {
+    font-size: 16px;
+  }
+  .label {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .note {
+    margin-top: 18px;
+    font-size: 12px;
+  }
+}
+
 @media (max-width: 900px) {
   .top {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     gap: 0;
+  }
+  .top > div:first-child {
+    display: contents;
+  }
+  .top > div:first-child > a {
+    order: 2;
+    margin-top: 32px;
+  }
+  .title {
+    margin: 16px 0 28px;
+    font-size: 27px;
+  }
+  .text {
+    order: 1;
+    margin-top: 0;
+    font-size: 15px;
+  }
+  .text p + p {
+    margin-top: 14px;
   }
   .stats {
     grid-template-columns: 1fr 1fr;
-    gap: 32px 20px;
-    margin-top: 56px;
+    gap: 0 16px;
+    margin-top: 36px;
+  }
+  .stat {
+    padding: 20px 0 22px;
   }
   .number {
-    font-size: 40px;
+    font-size: 34px;
+  }
+  .number small {
+    margin-left: 5px;
+    font-size: 14px;
+  }
+  .label {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .note {
+    margin-top: 4px;
+    text-align: left;
   }
 }

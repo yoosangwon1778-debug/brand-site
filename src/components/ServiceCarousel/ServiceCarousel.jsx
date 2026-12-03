@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import styles from './ServiceCarousel.module.css'
 import Container from '../common/Container'
 import SectionHead from '../common/SectionHead'
@@ -7,9 +7,22 @@ import FadeUp from '../common/FadeUp'
 
 const pad = (n) => String(n).padStart(2, '0')
 
+const AUTO = '(max-width: 1279px)'
+
 const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) => {
   const total = cards.length
   const [current, setCurrent] = useState(startIndex)
+  const [playing, setPlaying] = useState(
+    () =>
+      window.matchMedia(AUTO).matches &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  )
+
+  useEffect(() => {
+    if (!playing) return
+    const id = setTimeout(() => setCurrent((i) => (i + 1) % total), 5000)
+    return () => clearTimeout(id)
+  }, [current, playing, total])
 
   const placeOf = (i) => {
     const d = (i - current + total) % total
@@ -33,7 +46,10 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
             onClick={i !== current ? () => setCurrent(i) : undefined}
           >
             <ImageSlot src={card.image.src} alt={card.image.alt} />
-            <span className={styles.tag}>{tagLabel} {pad(i + 1)}</span>
+            <span className={styles.tag}>
+              <span className={styles.tagNo}>{tagLabel} {pad(i + 1)}</span>
+              <span className={styles.tagName}>{card.title}</span>
+            </span>
             <div className={styles.desc}>
               <b>{card.title}</b>
               {card.desc}
@@ -58,11 +74,21 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
         </button>
       </FadeUp>
 
-      <div className={styles.dots} aria-hidden="true">
+      <div className={styles.dots}>
         {cards.map((card, i) => (
-          <span key={card.title} className={i === current ? styles.on : ''}></span>
+          <span key={card.title} className={i === current ? styles.on : ''} aria-hidden="true"></span>
         ))}
+        <button
+          className={styles.pause}
+          type="button"
+          aria-label={playing ? '자동 넘김 멈춤' : '자동 넘김 재생'}
+          onClick={() => setPlaying(!playing)}
+        >
+          {playing ? '❚❚' : '▶'}
+        </button>
       </div>
+
+      <p className={styles.caption} aria-live="polite">{cards[current].desc}</p>
     </section>
   )
 }

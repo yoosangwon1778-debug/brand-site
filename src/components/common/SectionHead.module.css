@@ -20,3 +20,34 @@
     padding-bottom: 3px;
     border-bottom: 1px solid currentColor;
 }
+
+@media (max-width: 1279px) {
+    .head {
+        margin-bottom: 40px;
+    }
+    .title {
+        margin-top: 18px;
+        font-size: 38px;
+        line-height: 1.32;
+    }
+    .more {
+        padding-bottom: 5px;
+    }
+}
+
+@media (max-width: 900px) {
+    .head {
+        flex-wrap: nowrap;
+        margin-bottom: 30px;
+    }
+    .title {
+        margin-top: 14px;
+        font-size: 27px;
+        line-height: 1.38;
+    }
+    .more {
+        flex-shrink: 0;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+}

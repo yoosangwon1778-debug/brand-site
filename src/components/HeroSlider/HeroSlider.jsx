@@ -81,10 +81,10 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
             >
               <Icon name={playing ? 'pause' : 'play'} />
             </button>
-            <button className={styles.circle} type="button" aria-label="이전" onClick={() => go(index - 1)}>
+            <button className={`${styles.circle} ${styles.step}`} type="button" aria-label="이전" onClick={() => go(index - 1)}>
               <Icon name="prev" />
             </button>
-            <button className={styles.circle} type="button" aria-label="다음" onClick={() => go(index + 1)}>
+            <button className={`${styles.circle} ${styles.step}`} type="button" aria-label="다음" onClick={() => go(index + 1)}>
               <Icon name="next" />
             </button>
             <span className={styles.scroll}>{scroll}</span>

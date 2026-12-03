@@ -7,9 +7,14 @@
 html {
   scroll-padding-top: 92px;
 }
+@media (max-width: 1279px) {
+  html {
+    scroll-padding-top: 66px;
+  }
+}
 @media (max-width: 900px) {
   html {
-    scroll-padding-top: 64px;
+    scroll-padding-top: 60px;
   }
 }
 
