@@ -1,5 +1,5 @@
 .wrap {
-    max-width: var(--content-max);
+    max-width: calc(var(--content-max) + var(--gutter) * 2);
     margin: 0 auto;
     padding: 0 var(--gutter);
 }

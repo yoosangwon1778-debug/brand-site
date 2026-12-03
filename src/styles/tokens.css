@@ -25,14 +25,8 @@
   --serif: 'Noto Serif KR', serif;
 
   --section-y: 140px;
-  --gutter: 240px;
+  --gutter: 7vw;
   --content-max: 1440px;
-}
-
-@media (max-width: 1600px) {
-  :root {
-    --gutter: 7vw;
-  }
 }
 
 @media (max-width: 1279px) {
