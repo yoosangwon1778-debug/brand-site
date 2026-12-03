@@ -65,7 +65,7 @@ export const business = {
       en: 'Hottracks · 문보장',
       title: '문구·음반 유통',
       desc: '핫트랙스와 문보장에서 문구, 기프트, 음반 등 일상의 취향을 만납니다.',
-      image: { src: '/images/business/biz-2.jpg', alt: '문구와 노트가 진열된 매장' },
+      image: { src: '/images/business/biz-02.jpg', alt: '층층이 쌓인 스프링 노트' },
     },
     {
       no: '03',
@@ -73,7 +73,7 @@ export const business = {
       en: 'eBook · sam',
       title: '전자책',
       desc: "국내 최초 전자책 구독서비스 'sam'부터 오디오북, 전자도서관까지 스마트한 독서를 이끕니다.",
-      image: { src: '/images/business/biz-3.jpg', alt: '전자책 단말기로 책을 읽는 모습' },
+      image: { src: '/images/business/biz-03.jpg', alt: '손에 든 전자책 단말기' },
     },
     {
       no: '04',
@@ -81,7 +81,7 @@ export const business = {
       en: 'Publishing · 북다',
       title: '출판',
       desc: "베스트셀러와 300여 종이 넘는 콘텐츠를 낸 경험으로 문화 전문 출판 브랜드 '북다'를 운영합니다.",
-      image: { src: '/images/business/biz-4.jpg', alt: '책상 위에 쌓인 새 책' },
+      image: { src: '/images/business/biz-04.jpg', alt: '원고에 교정 표시를 하는 손' },
     },
     {
       no: '05',
@@ -89,7 +89,7 @@ export const business = {
       en: 'Reading Tree',
       title: '독서 컨설팅',
       desc: '교보문고 리딩트리가 기업의 가치와 역량에 맞춘 독서 경영 컨설팅을 제공합니다.',
-      image: { src: '/images/business/biz-5.jpg', alt: '여럿이 모여 책 이야기를 나누는 모습' },
+      image: { src: '/images/business/biz-05.jpg', alt: '둘러앉아 함께 책 읽는 모임' },
     },
   ],
 }
@@ -102,7 +102,7 @@ export const service = {
     {
       title: '바로드림',
       desc: '온라인에서 주문하고 매장에서 바로 찾는 픽업 서비스',
-      image: { src: '/images/service/service-1.jpg', alt: '서점에서 주문한 책을 쇼핑백에 담아 건네받는 모습' },
+      image: { src: '/images/service/service-01.jpg', alt: '영수증과 종이봉투를 건네는 직원' },
     },
     {
       title: '교보아트스페이스',
@@ -112,7 +112,7 @@ export const service = {
     {
       title: '강연 프로그램',
       desc: "대표 강연 브랜드 '보라쇼', '명강의 Big10', '트렌드 프리뷰'",
-      image: { src: '/images/service/service-3.jpg', alt: '강연장에서 연사의 강연을 듣는 청중' },
+      image: { src: '/images/service/service-03.jpg', alt: '객석을 향해 말하는 연사' },
     },
   ],
   startIndex: 1,
@@ -175,13 +175,10 @@ export const footer = {
     '사진 출처',
     '히어로 1·2·3 · Pexels · Pexels 라이선스',
     '비즈니스 01 · 위키미디어 커먼즈 Kyobo_bookstore,_Seoul.jpg · 작가 Teemeah · CC BY-SA 4.0 · commons.wikimedia.org/wiki/File:Kyobo_bookstore,_Seoul.jpg',
-    '비즈니스 02 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
-    '비즈니스 03 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
-    '비즈니스 04 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
-    '비즈니스 05 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
-    '서비스 01 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
+    '비즈니스 02~05 · Pexels · Pexels 라이선스',
+    '서비스 01 · Pexels · Pexels 라이선스',
     '서비스 02 · Pexels · Pexels 라이선스',
-    '서비스 03 · 사이트 TODO · 작가 TODO · 라이선스 TODO',
+    '서비스 03 · Pexels · Pexels 라이선스',
     '회사 연혁 1980~2026 · Pexels · Pexels 라이선스',
   ],
   top: 'TOP',
