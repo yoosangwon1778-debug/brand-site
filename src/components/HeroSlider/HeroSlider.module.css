@@ -1,7 +1,7 @@
 .hero {
   position: relative;
-  height: 100vh;
-  height: 100svh;
+  height: calc(100vh / var(--z));
+  height: calc(100svh / var(--z));
   min-height: 640px;
   max-height: 1200px;
   padding: 0;
@@ -38,7 +38,7 @@
 }
 .title {
   margin: 18px 0 22px;
-  font-size: clamp(34px, 3.6vw, 64px);
+  font-size: clamp(34px, calc(3.6vw / var(--z)), 64px);
   font-weight: 700;
   line-height: 1.35;
 }

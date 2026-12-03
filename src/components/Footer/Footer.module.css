@@ -8,7 +8,7 @@
 
 .topBtn {
   position: absolute;
-  right: 3vw;
+  right: calc(3vw / var(--z));
   top: -30px;
   width: 60px;
   height: 60px;

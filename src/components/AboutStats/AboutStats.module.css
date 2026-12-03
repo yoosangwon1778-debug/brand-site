@@ -7,7 +7,7 @@
 
 .title {
   margin: 10px 0 40px;
-  font-size: clamp(28px, 2.6vw, 44px);
+  font-size: clamp(28px, calc(2.6vw / var(--z)), 44px);
   font-weight: 700;
   line-height: 1.4;
 }

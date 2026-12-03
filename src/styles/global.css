@@ -5,6 +5,7 @@
 }
 
 html {
+  zoom: var(--z);
   scroll-padding-top: 92px;
 }
 @media (max-width: 1279px) {

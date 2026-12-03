@@ -3,7 +3,7 @@
 }
 
 .row {
-  --bleed: calc(var(--gutter) + max(0px, (100vw - var(--content-max) - var(--gutter) * 2) / 2));
+  --bleed: calc(var(--gutter) + max(0px, (100vw / var(--z) - var(--content-max) - var(--gutter) * 2) / 2));
   display: flex;
   gap: 20px;
   margin-right: calc(-1 * var(--bleed));
@@ -24,7 +24,7 @@
 .card {
   position: relative;
   display: flex;
-  flex: 0 0 clamp(280px, calc((100vw - var(--bleed) - 180px) / 4), 336px);
+  flex: 0 0 clamp(280px, calc((100vw / var(--z) - var(--bleed) - 180px) / 4), 336px);
   flex-direction: column;
   aspect-ratio: 336 / 450;
   overflow: hidden;
