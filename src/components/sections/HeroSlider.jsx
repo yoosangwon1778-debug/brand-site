@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import styles from './HeroSlider.module.css'
 import Container from '../common/Container'
 import Eyebrow from '../common/Eyebrow'
@@ -22,6 +23,7 @@ const Icon = ({ name }) => {
 }
 
 const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
+  const { t } = useTranslation()
   const total = slides.length
   const [index, setIndex] = useState(0)
   const [playing, setPlaying] = useState(
@@ -37,7 +39,7 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
   }, [index, playing, total])
 
   return (
-    <section className={styles.hero} aria-roledescription="carousel" aria-label="메인 슬라이드">
+    <section className={styles.hero} aria-roledescription="carousel" aria-label={t('a11y.heroLabel')}>
       {slides.map((slide, i) => (
         <div
           key={i}
@@ -76,15 +78,15 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
             <button
               className={styles.circle}
               type="button"
-              aria-label={playing ? '일시정지' : '재생'}
+              aria-label={playing ? t('a11y.pause') : t('a11y.play')}
               onClick={() => setPlaying(!playing)}
             >
               <Icon name={playing ? 'pause' : 'play'} />
             </button>
-            <button className={`${styles.circle} ${styles.step}`} type="button" aria-label="이전" onClick={() => go(index - 1)}>
+            <button className={`${styles.circle} ${styles.step}`} type="button" aria-label={t('a11y.prev')} onClick={() => go(index - 1)}>
               <Icon name="prev" />
             </button>
-            <button className={`${styles.circle} ${styles.step}`} type="button" aria-label="다음" onClick={() => go(index + 1)}>
+            <button className={`${styles.circle} ${styles.step}`} type="button" aria-label={t('a11y.next')} onClick={() => go(index + 1)}>
               <Icon name="next" />
             </button>
             <span className={styles.scroll}>{scroll}</span>

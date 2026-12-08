@@ -1,9 +1,11 @@
 import React from 'react'
+import { useTranslation } from 'react-i18next'
 import styles from './Footer.module.css'
 import Container from '../common/Container'
 import Logo from '../common/Logo'
 
 const Footer = ({ logo, menus, familySite, info, copyright, credits, top }) => {
+  const { t } = useTranslation()
   const scrollToTop = () => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' })
@@ -11,7 +13,7 @@ const Footer = ({ logo, menus, familySite, info, copyright, credits, top }) => {
 
   return (
     <footer className={styles.footer}>
-      <button className={styles.topBtn} type="button" aria-label="맨 위로" onClick={scrollToTop}>
+      <button className={styles.topBtn} type="button" aria-label={t('a11y.toTop')} onClick={scrollToTop}>
         {top}
       </button>
       <Container>
@@ -21,7 +23,7 @@ const Footer = ({ logo, menus, familySite, info, copyright, credits, top }) => {
             {familySite} <span aria-hidden="true">⌄</span>
           </div>
         </div>
-        <nav className={styles.fnav} aria-label="푸터 메뉴">
+        <nav className={styles.fnav} aria-label={t('a11y.footerNav')}>
           {menus.map((menu) => (
             <a key={menu.href} href={menu.href}>{menu.label}</a>
           ))}

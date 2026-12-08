@@ -1,10 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import styles from './HistoryCards.module.css'
 import Container from '../common/Container'
 import SectionHead from '../common/SectionHead'
 import FadeUp from '../common/FadeUp'
 
 const HistoryCards = ({ eyebrow, title, more, items }) => {
+  const { t } = useTranslation()
   const rowRef = useRef(null)
   const [bar, setBar] = useState({ left: 0, width: 100, atStart: true, atEnd: false })
 
@@ -44,7 +46,7 @@ const HistoryCards = ({ eyebrow, title, more, items }) => {
           ref={rowRef}
           className={styles.row}
           tabIndex={0}
-          aria-label="회사 연혁, 옆으로 스크롤해서 더 보기"
+          aria-label={t('a11y.historyList')}
         >
           {items.map((item) => (
             <li key={item.year} className={styles.card} style={{ backgroundColor: item.color }}>
@@ -68,7 +70,7 @@ const HistoryCards = ({ eyebrow, title, more, items }) => {
           <button
             className={styles.navBtn}
             type="button"
-            aria-label="이전 연혁"
+            aria-label={t('a11y.prevHistory')}
             disabled={bar.atStart}
             onClick={() => move(-1)}
           >
@@ -77,7 +79,7 @@ const HistoryCards = ({ eyebrow, title, more, items }) => {
           <button
             className={styles.navBtn}
             type="button"
-            aria-label="다음 연혁"
+            aria-label={t('a11y.nextHistory')}
             disabled={bar.atEnd}
             onClick={() => move(1)}
           >

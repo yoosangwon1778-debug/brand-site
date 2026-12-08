@@ -1,11 +1,18 @@
 import React, { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import styles from './Header.module.css'
 import Container from '../common/Container'
 import Logo from '../common/Logo'
 
 const COMPACT = '(max-width: 1279px)'
 
-const Header = ({ logo, menus, lang, menuButtons = [], copyright }) => {
+const LANGS = [
+  { code: 'ko', label: 'KOR' },
+  { code: 'en', label: 'ENG' },
+]
+
+const Header = ({ logo, menus, menuButtons = [], copyright }) => {
+  const { t, i18n } = useTranslation()
   const [solid, setSolid] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const [isCompact, setIsCompact] = useState(() => window.matchMedia(COMPACT).matches)
@@ -43,12 +50,30 @@ const Header = ({ logo, menus, lang, menuButtons = [], copyright }) => {
   const headerClass = `${styles.header}${solid || menuOpen ? ` ${styles.solid}` : ''}`
   const close = () => setMenuOpen(false)
 
+  const langSwitch = (
+    <div className={styles.lang} role="group" aria-label={t('a11y.langGroup')}>
+      {LANGS.map((item, i) => (
+        <React.Fragment key={item.code}>
+          {i > 0 && <span aria-hidden="true">|</span>}
+          <button
+            type="button"
+            className={i18n.resolvedLanguage === item.code ? styles.active : undefined}
+            aria-pressed={i18n.resolvedLanguage === item.code}
+            onClick={() => i18n.changeLanguage(item.code)}
+          >
+            {item.label}
+          </button>
+        </React.Fragment>
+      ))}
+    </div>
+  )
+
   return (
     <header className={headerClass}>
       <Container>
         <div className={styles.inner}>
           <Logo name={logo} />
-          <nav className={styles.nav} aria-label="주요 메뉴">
+          <nav className={styles.nav} aria-label={t('a11y.mainNav')}>
             {menus.map((menu) => (
               <a key={menu.href} href={menu.href}>
                 {menu.label}
@@ -56,11 +81,11 @@ const Header = ({ logo, menus, lang, menuButtons = [], copyright }) => {
             ))}
           </nav>
           <div className={styles.util}>
-            <span className={styles.lang}>{lang}</span>
+            {langSwitch}
             <button
               className={`${styles.burger}${menuOpen ? ` ${styles.burgerOpen}` : ''}`}
               type="button"
-              aria-label={menuOpen ? '메뉴 닫기' : '메뉴 열기'}
+              aria-label={menuOpen ? t('a11y.menuClose') : t('a11y.menuOpen')}
               aria-expanded={menuOpen}
               aria-controls="site-menu"
               aria-hidden={isCompact ? undefined : true}
@@ -78,7 +103,7 @@ const Header = ({ logo, menus, lang, menuButtons = [], copyright }) => {
       {menuOpen && (
         <div id="site-menu" className={styles.panel}>
           <Container>
-            <nav className={styles.panelNav} aria-label="전체 메뉴">
+            <nav className={styles.panelNav} aria-label={t('a11y.fullNav')}>
               {menus.map((menu) => (
                 <a key={menu.href} href={menu.href} onClick={close}>
                   {menu.label}
@@ -101,7 +126,7 @@ const Header = ({ logo, menus, lang, menuButtons = [], copyright }) => {
               </div>
             )}
             <div className={styles.panelFoot}>
-              <span>{lang}</span>
+              {langSwitch}
               {copyright && <small>{copyright}</small>}
             </div>
           </Container>

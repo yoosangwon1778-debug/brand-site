@@ -212,6 +212,8 @@
     text-wrap: balance;
   }
   .values {
+    flex-wrap: wrap;
+    row-gap: 8px;
     margin-top: 18px;
     padding-top: 16px;
   }

@@ -1,0 +1,372 @@
+{
+  "title": "About Kyobo Book Centre",
+  "notice": "Concept mockup for a class assignment · Not the official Kyobo Book Centre website · Content is based on the Kyobo Book Centre company page",
+  "logo": "Kyobo Book Centre",
+  "menus": [
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Business",
+      "href": "#biz"
+    },
+    {
+      "label": "Services",
+      "href": "#service"
+    },
+    {
+      "label": "Social Impact",
+      "href": "#csr"
+    },
+    {
+      "label": "Vision",
+      "href": "#vision"
+    },
+    {
+      "label": "History",
+      "href": "#history"
+    }
+  ],
+  "hero": {
+    "eyebrow": "SINCE 1980",
+    "title": [
+      "People make books,",
+      "and books make people"
+    ],
+    "desc": [
+      "Kyobo Book Centre helps everyone grow through broad intellectual and cultural experiences",
+      "and achieve their precious dreams."
+    ],
+    "slides": [
+      {
+        "src": "/images/hero/hero-slide1_recommended.jpg",
+        "alt": "A bookstore with customers choosing books"
+      },
+      {
+        "src": "/images/hero/hero-slide2_recommended.jpg",
+        "alt": "A dark, modern aisle between bookshelves"
+      },
+      {
+        "src": "/images/hero/hero-slide3_recommended.jpg",
+        "alt": "A bright, spacious modern book space"
+      }
+    ],
+    "scroll": "SCROLL ↓"
+  },
+  "about": {
+    "eyebrow": "ABOUT US",
+    "title": [
+      "1980,",
+      "A bookstore that began at the Gwanghwamun intersection"
+    ],
+    "button": {
+      "label": "View history →",
+      "href": "#history"
+    },
+    "paragraphs": [
+      "Making it easy for anyone in Korea to read books. Believing this work holds value beyond profit, Kyobo Book Centre opened a bookstore in the heart of Gwanghwamun.",
+      "Today, while staying true to the essence of a bookstore, it is growing into a cultural complex that shares culture and art, and into digital services that let you meet books anytime, anywhere, as if in your own library."
+    ],
+    "stats": [
+      {
+        "number": "1980",
+        "unit": "",
+        "label": "Gwanghwamun store opened"
+      },
+      {
+        "number": "30",
+        "unit": "years running",
+        "label": "No. 1 large bookstore, Korean Customer Satisfaction Index (KCSI)"
+      },
+      {
+        "number": "19",
+        "unit": "years running",
+        "label": "No. 1 large bookstore, National Customer Satisfaction Index (NCSI)"
+      },
+      {
+        "number": "3",
+        "unit": "years running",
+        "label": "No. 1, Korean Service Quality Index (KS-SQI)"
+      }
+    ],
+    "note": "Awards as of 2026"
+  },
+  "business": {
+    "eyebrow": "BUSINESS",
+    "title": "Business",
+    "more": {
+      "label": "View all businesses →",
+      "href": "#"
+    },
+    "items": [
+      {
+        "no": "01",
+        "spine": "#1F7A45",
+        "en": "Books",
+        "title": "Books",
+        "desc": "Our stores are cultural resting places where anyone can stay comfortably, and our online mall is where you conveniently meet knowledge and cultural content.",
+        "image": {
+          "src": "/images/business/biz-01_recommended.jpg",
+          "alt": "Inside a Kyobo Book Centre store in Seoul"
+        }
+      },
+      {
+        "no": "02",
+        "spine": "linear-gradient(135deg, #46872A, #1F7A45)",
+        "en": "Hottracks · Munbojang",
+        "title": "Stationery & Music Retail",
+        "desc": "At Hottracks and Munbojang, discover everyday tastes in stationery, gifts, and music.",
+        "image": {
+          "src": "/images/business/biz-02.jpg",
+          "alt": "A stack of spiral notebooks"
+        }
+      },
+      {
+        "no": "03",
+        "spine": "radial-gradient(circle at 70% 30%, #2F8F5B, #0E1A14 70%)",
+        "en": "eBook · sam",
+        "title": "eBooks",
+        "desc": "From 'sam', Korea's first eBook subscription service, to audiobooks and digital libraries, we lead smart reading.",
+        "image": {
+          "src": "/images/business/biz-03.jpg",
+          "alt": "An e-reader held in hand"
+        }
+      },
+      {
+        "no": "04",
+        "spine": "radial-gradient(circle at 30% 40%, #4F6FA8, #13284C 75%)",
+        "en": "Publishing · Bookda",
+        "title": "Publishing",
+        "desc": "Drawing on experience publishing bestsellers and more than 300 titles, we run 'Bookda', a culture-focused publishing brand.",
+        "image": {
+          "src": "/images/business/biz-04.jpg",
+          "alt": "A hand marking corrections on a manuscript"
+        }
+      },
+      {
+        "no": "05",
+        "spine": "#1B3A6B",
+        "en": "Reading Tree",
+        "title": "Reading Consulting",
+        "desc": "Kyobo Reading Tree provides reading-management consulting tailored to each company's values and capabilities.",
+        "image": {
+          "src": "/images/business/biz-05.jpg",
+          "alt": "A group reading books together in a circle"
+        }
+      }
+    ]
+  },
+  "service": {
+    "eyebrow": "SERVICE",
+    "title": [
+      "Starting from a bookstore,",
+      "an experience that grows from knowledge into culture"
+    ],
+    "tagLabel": "SERVICE",
+    "cards": [
+      {
+        "title": "Baro Dream",
+        "desc": "A pickup service: order online and collect right away at the store",
+        "image": {
+          "src": "/images/service/service-01.jpg",
+          "alt": "A staff member handing over a receipt and a paper bag"
+        }
+      },
+      {
+        "title": "Kyobo Art Space",
+        "desc": "An 'art space inside a bookstore' opened in 2015, free for everyone to visit",
+        "image": {
+          "src": "/images/service/service-02_recommended.jpg",
+          "alt": "Visitors looking around a white-walled gallery"
+        }
+      },
+      {
+        "title": "Lecture Programs",
+        "desc": "Signature lecture brands 'Bora Show', 'Big10 Great Lectures', and 'Trend Preview'",
+        "image": {
+          "src": "/images/service/service-03.jpg",
+          "alt": "A speaker talking to the audience"
+        }
+      }
+    ],
+    "startIndex": 1
+  },
+  "csr": {
+    "eyebrow": "SOCIAL CONTRIBUTION",
+    "title": "Social Impact",
+    "more": {
+      "label": "More on social impact →",
+      "href": "#"
+    },
+    "rows": [
+      {
+        "art": [
+          "The power of",
+          "a handwritten line"
+        ],
+        "tone": "light",
+        "caption": {
+          "title": "Handwriting Culture Campaign",
+          "sub": "Handwriting contest"
+        },
+        "heading": "Rewriting the value of handwriting",
+        "text": "In an age when handwriting feels unfamiliar and difficult, Kyobo Book Centre is spreading a beautiful handwriting culture through its handwriting contest.",
+        "button": {
+          "label": "Learn more →",
+          "href": "#"
+        }
+      },
+      {
+        "art": [
+          "To places books",
+          "cannot reach"
+        ],
+        "tone": "navy",
+        "caption": {
+          "title": "Happy Dream Library",
+          "sub": "Support for children with limited access to reading"
+        },
+        "heading": "A virtuous cycle of knowledge and sharing",
+        "text": "Together with SK Innovation and Save the Children, we run 'Happy Dream Library' for children in difficult reading environments, and continue sharing through stationery donations.",
+        "button": {
+          "label": "Learn more →",
+          "href": "#"
+        }
+      }
+    ]
+  },
+  "vision": {
+    "tag": "VISION",
+    "en": "Books & Beyond",
+    "title": "A leading knowledge-culture company that expands customer value",
+    "values": [
+      "Challenge & Creativity",
+      "Customer Focus",
+      "Honesty & Integrity"
+    ],
+    "buttons": [
+      {
+        "label": "Find a store near you →",
+        "href": "#",
+        "variant": "white"
+      },
+      {
+        "label": "Browse online →",
+        "href": "#",
+        "variant": "outlineLight"
+      }
+    ]
+  },
+  "history": {
+    "eyebrow": "HISTORY",
+    "title": "Company History",
+    "more": {
+      "label": "View full history →",
+      "href": "#"
+    },
+    "items": [
+      {
+        "year": "1980",
+        "title": [
+          "Opened in",
+          "Gwanghwamun"
+        ],
+        "memo": "\"People make books, and books make people\"",
+        "color": "#1F7A45",
+        "image": "/images/history/history-1980_recommended.jpg"
+      },
+      {
+        "year": "2013",
+        "title": [
+          "Korea's first",
+          "eBook membership",
+          "service 'sam'"
+        ],
+        "memo": "Launched in February",
+        "color": "#1B3A6B",
+        "image": "/images/history/history-2013_recommended.jpg"
+      },
+      {
+        "year": "2015",
+        "title": [
+          "Gwanghwamun store renewal,",
+          "Kyobo Art Space",
+          "opened"
+        ],
+        "memo": "November · Kauri table installed",
+        "color": "#1F7A45",
+        "image": "/images/history/history-2015_recommended.jpg"
+      },
+      {
+        "year": "2020",
+        "title": [
+          "40th",
+          "anniversary"
+        ],
+        "memo": "September · sam 7.8 eBook reader released",
+        "color": "#1B3A6B",
+        "image": "/images/history/history-2020_recommended.jpg"
+      },
+      {
+        "year": "2023",
+        "title": [
+          "Kyobo Book Centre &",
+          "Kyobo Hottracks",
+          "merged"
+        ],
+        "memo": "July",
+        "color": "#1F7A45",
+        "image": "/images/history/history-2023_recommended.jpg"
+      },
+      {
+        "year": "2026",
+        "title": [
+          "Suwon store opened"
+        ],
+        "memo": "July · No. 1 in KCSI for both large and online bookstores",
+        "color": "#1B3A6B",
+        "image": "/images/history/history-2026_recommended.jpg"
+      }
+    ]
+  },
+  "footer": {
+    "familySite": "FAMILY SITE",
+    "info": [
+      "Company Info · Customer Center · Terms of Use · Privacy Policy"
+    ],
+    "copyright": "© 2026 Class assignment mockup",
+    "credits": [
+      "Photo credits",
+      "Hero 1·2·3 · Pexels · Pexels License",
+      "Business 01 · Wikimedia Commons Kyobo_bookstore,_Seoul.jpg · by Teemeah · CC BY-SA 4.0 · commons.wikimedia.org/wiki/File:Kyobo_bookstore,_Seoul.jpg",
+      "Business 02–05 · Pexels · Pexels License",
+      "Service 01 · Pexels · Pexels License",
+      "Service 02 · Pexels · Pexels License",
+      "Service 03 · Pexels · Pexels License",
+      "Company history 1980–2026 · Pexels · Pexels License"
+    ],
+    "top": "TOP"
+  },
+  "a11y": {
+    "mainNav": "Main menu",
+    "fullNav": "Full menu",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "langGroup": "Choose language",
+    "heroLabel": "Main slides",
+    "pause": "Pause",
+    "play": "Play",
+    "prev": "Previous",
+    "next": "Next",
+    "prevBiz": "Previous business",
+    "nextBiz": "Next business",
+    "autoPause": "Pause auto-advance",
+    "autoPlay": "Play auto-advance",
+    "historyList": "Company history, scroll sideways to see more",
+    "prevHistory": "Previous history",
+    "nextHistory": "Next history",
+    "footerNav": "Footer menu",
+    "toTop": "Back to top"
+  }
+}

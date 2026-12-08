@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import styles from './ServiceCarousel.module.css'
 import Container from '../common/Container'
 import SectionHead from '../common/SectionHead'
@@ -10,6 +11,7 @@ const pad = (n) => String(n).padStart(2, '0')
 const AUTO = '(max-width: 1279px)'
 
 const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) => {
+  const { t } = useTranslation()
   const total = cards.length
   const [current, setCurrent] = useState(startIndex)
   const [playing, setPlaying] = useState(
@@ -59,7 +61,7 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
         <button
           className={`${styles.navBtn} ${styles.prev}`}
           type="button"
-          aria-label="이전"
+          aria-label={t('a11y.prev')}
           onClick={() => setCurrent((current - 1 + total) % total)}
         >
           ←
@@ -67,7 +69,7 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
         <button
           className={`${styles.navBtn} ${styles.next}`}
           type="button"
-          aria-label="다음"
+          aria-label={t('a11y.next')}
           onClick={() => setCurrent((current + 1) % total)}
         >
           →
@@ -81,7 +83,7 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
         <button
           className={styles.pause}
           type="button"
-          aria-label={playing ? '자동 넘김 멈춤' : '자동 넘김 재생'}
+          aria-label={playing ? t('a11y.autoPause') : t('a11y.autoPlay')}
           onClick={() => setPlaying(!playing)}
         >
           {playing ? '❚❚' : '▶'}
