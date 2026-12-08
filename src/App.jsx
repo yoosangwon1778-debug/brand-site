@@ -3,7 +3,7 @@ import NoticeBar from './components/common/NoticeBar'
 import Header from './components/Header/Header'
 import HeroSlider from './components/HeroSlider/HeroSlider'
 import AboutStats from './components/AboutStats/AboutStats'
-import BusinessAccordion from './components/BusinessAccordion/BusinessAccordion'
+import BusinessTabs from './components/BusinessTabs/BusinessTabs'
 import ServiceCarousel from './components/ServiceCarousel/ServiceCarousel'
 import CsrZigzag from './components/CsrZigzag/CsrZigzag'
 import VisionBand from './components/VisionBand/VisionBand'
@@ -37,7 +37,7 @@ const App = () => {
       <main>
         <HeroSlider {...hero} />
         <AboutStats {...about} />
-        <BusinessAccordion {...business} />
+        <BusinessTabs {...business} />
         <ServiceCarousel {...service} />
         <CsrZigzag {...csr} />
         <VisionBand {...vision} />
