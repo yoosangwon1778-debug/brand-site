@@ -49,10 +49,6 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
             onClick={i !== current ? () => setCurrent(i) : undefined}
           >
             <ImageSlot src={card.image.src} alt={card.image.alt} />
-            <span className={styles.tag}>
-              <span className={styles.tagNo}>{tagLabel} {pad(i + 1)}</span>
-              <span className={styles.tagName}>{card.title}</span>
-            </span>
             <div className={styles.desc}>
               <span className={styles.descNo}>{tagLabel} {pad(i + 1)}</span>
               <b>{card.title}</b>
@@ -91,8 +87,6 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
           {playing ? '❚❚' : '▶'}
         </button>
       </div>
-
-      <p className={styles.caption} aria-live="polite">{cards[current].desc}</p>
     </section>
   )
 }

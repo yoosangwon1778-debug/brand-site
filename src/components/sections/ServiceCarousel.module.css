@@ -59,22 +59,6 @@
   filter: saturate(0.9);
 }
 
-.tag {
-  position: absolute;
-  right: 0;
-  top: 0;
-  z-index: 1;
-  display: none;
-  place-items: center;
-  width: 180px;
-  height: 72px;
-  background-color: var(--green);
-  color: #fff;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-}
-
 .desc {
   position: absolute;
   left: 0;
@@ -100,10 +84,6 @@
   font-size: 20px;
 }
 
-.left .tag,
-.right .tag,
-.hideLeft .tag,
-.hideRight .tag,
 .left .desc,
 .right .desc,
 .hideLeft .desc,
@@ -156,9 +136,7 @@
   outline-offset: 5px;
 }
 
-.tagName,
-.pause,
-.caption {
+.pause {
   display: none;
 }
 
@@ -195,31 +173,6 @@
   .hideRight {
     left: calc(50% + 2 * (var(--card-w) + var(--peek-gap)));
   }
-  .tag {
-    display: grid;
-    width: 150px;
-    height: 150px;
-    padding: 0 14px;
-    font-size: 17px;
-    letter-spacing: 0;
-    line-height: 1.4;
-    text-align: center;
-  }
-  .tag::after {
-    content: "\2197";
-    position: absolute;
-    right: 14px;
-    top: 10px;
-    font-size: 18px;
-    font-weight: 400;
-  }
-  .tagNo,
-  .desc {
-    display: none;
-  }
-  .tagName {
-    display: block;
-  }
   .navBtn {
     top: 62%;
     width: var(--btn);
@@ -254,23 +207,14 @@
     margin-left: 4px;
     font-size: 12px;
   }
-  .caption {
-    display: block;
-    max-width: var(--card-w);
-    margin: 8px auto 0;
-    padding: 0 20px;
-    color: var(--text-body);
-    font-size: 15px;
-    text-align: center;
-  }
 }
 
 @media (max-width: 900px) {
   .carousel {
     --card-w: calc(100vw - 80px);
-    --side-h: 204px;
+    --side-h: 180px;
     --peek-gap: 12px;
-    --btn: 44px;
+    --btn: 36px;
     height: 230px;
   }
   .card,
@@ -278,18 +222,17 @@
     top: 0;
     bottom: auto;
   }
-  .tag {
-    width: auto;
-    min-width: 100px;
-    height: 100px;
-    padding: 0 14px;
-    font-size: 14px;
-    line-height: 1.35;
+  .desc {
+    padding: 12px 16px;
+    font-size: 13px;
+    line-height: 1.5;
   }
-  .tag::after {
-    right: 8px;
-    top: 4px;
-    font-size: 15px;
+  .descNo {
+    margin-bottom: 2px;
+    font-size: 11px;
+  }
+  .desc b {
+    font-size: 16px;
   }
   .navBtn {
     top: calc(100% + 24px);
@@ -323,11 +266,5 @@
     width: 32px;
     margin-left: 0;
     font-size: 11px;
-  }
-  .caption {
-    margin-top: 16px;
-    font-size: 14px;
-    line-height: 1.6;
-    text-align: left;
   }
 }

@@ -103,7 +103,7 @@
 
 @media (max-width: 1279px) {
   .footer {
-    padding: 52px 0 64px;
+    padding: 64px 0 64px;
   }
   .family {
     width: 220px;
@@ -112,7 +112,7 @@
     border-radius: 4px;
   }
   .fnav {
-    font-size: 15px;
+    font-size: 16px;
   }
 }
 
@@ -135,11 +135,11 @@
     order: 1;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 10px 0;
+    gap: 14px 0;
     margin: 20px 0 0;
     padding-bottom: 0;
     border-bottom: 0;
-    font-size: 14px;
+    font-size: 15px;
   }
   .family {
     order: 2;

@@ -27,8 +27,8 @@
     }
     .title {
         margin-top: 18px;
-        font-size: 38px;
-        line-height: 1.32;
+        font-size: 40px;
+        line-height: 1.3;
     }
     .more {
         padding-bottom: 5px;
@@ -42,8 +42,8 @@
     }
     .title {
         margin-top: 14px;
-        font-size: 27px;
-        line-height: 1.38;
+        font-size: 28px;
+        line-height: 1.36;
     }
     .more {
         flex-shrink: 0;

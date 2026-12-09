@@ -121,10 +121,11 @@
   }
   .title {
     margin: 16px 0 26px;
-    font-size: 46px;
+    font-size: 48px;
     line-height: 1.33;
   }
   .desc {
+    font-size: 18px;
     color: rgba(255, 255, 255, 0.88);
   }
   .ctrl {
@@ -173,7 +174,7 @@
     content: " ";
   }
   .ctrl {
-    bottom: 22px;
+    bottom: 28px;
   }
   .ctrlInner {
     gap: 16px;
