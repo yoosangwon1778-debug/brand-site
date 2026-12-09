@@ -1,6 +1,5 @@
 import React from 'react'
 import { useTranslation } from 'react-i18next'
-import NoticeBar from './components/common/NoticeBar'
 import Header from './components/layout/Header'
 import HeroSlider from './components/sections/HeroSlider'
 import AboutStats from './components/sections/AboutStats'
@@ -37,7 +36,6 @@ const App = () => {
         <HistoryCards {...get('history')} />
       </main>
       <Footer logo={t('logo')} menus={menus} {...footer} />
-      <NoticeBar text={t('notice')} />
     </>
   )
 }
