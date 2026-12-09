@@ -1,3 +1,9 @@
+@media (min-width: 1280px) {
+  .about {
+    padding: 80px 0;
+  }
+}
+
 .top {
   display: grid;
   grid-template-columns: 1fr 1fr;

@@ -1,6 +1,14 @@
 .history {
   overflow: hidden;
 }
+@media (min-width: 1280px) {
+  .history {
+    padding: 80px 0;
+  }
+  .history > :first-child > :first-child {
+    margin-bottom: 28px;
+  }
+}
 
 .row {
   --bleed: calc(var(--gutter) + max(0px, (100vw / var(--z) - var(--content-max) - var(--gutter) * 2) / 2));
