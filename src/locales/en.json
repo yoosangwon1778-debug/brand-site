@@ -107,7 +107,7 @@
         "title": "Books",
         "desc": "Our stores are cultural resting places where anyone can stay comfortably, and our online mall is where you conveniently meet knowledge and cultural content.",
         "image": {
-          "src": "/images/business/biz-01_recommended.jpg",
+          "src": "/images/business/biz-01.jpg",
           "alt": "Inside a Kyobo Book Centre store in Seoul"
         }
       },
@@ -188,6 +188,22 @@
           "src": "/images/service/service-03.jpg",
           "alt": "A speaker talking to the audience"
         }
+      },
+      {
+        "title": "Kauri Table",
+        "desc": "A 50,000-year-old kauri wood table at the heart of the Gwanghwamun store, open to every reader",
+        "image": {
+          "src": "/images/service/service-04.jpg",
+          "alt": "People reading at a long table"
+        }
+      },
+      {
+        "title": "Meet the Author",
+        "desc": "Book signings and book talks where authors and readers meet in person",
+        "image": {
+          "src": "/images/service/service-05.jpg",
+          "alt": "Readers with open books listening to an author"
+        }
       }
     ],
     "startIndex": 1
@@ -201,11 +217,10 @@
     },
     "rows": [
       {
-        "art": [
-          "The power of",
-          "a handwritten line"
-        ],
-        "tone": "light",
+        "image": {
+          "src": "/images/csr/csr-01.jpg",
+          "alt": "A hand writing on manuscript paper"
+        },
         "caption": {
           "title": "Handwriting Culture Campaign",
           "sub": "Handwriting contest"
@@ -218,11 +233,10 @@
         }
       },
       {
-        "art": [
-          "To places books",
-          "cannot reach"
-        ],
-        "tone": "navy",
+        "image": {
+          "src": "/images/csr/csr-02.jpg",
+          "alt": "Inside a bright children's library"
+        },
         "caption": {
           "title": "Happy Dream Library",
           "sub": "Support for children with limited access to reading"
@@ -256,7 +270,11 @@
         "href": "#",
         "variant": "outlineLight"
       }
-    ]
+    ],
+    "image": {
+      "src": "/images/vision/vision-bg.jpg",
+      "alt": ""
+    }
   },
   "history": {
     "eyebrow": "HISTORY",
@@ -285,7 +303,7 @@
         ],
         "memo": "Launched in February",
         "color": "#1B3A6B",
-        "image": "/images/history/history-2013_recommended.jpg"
+        "image": "/images/history/history-2013.jpg"
       },
       {
         "year": "2015",
@@ -306,7 +324,7 @@
         ],
         "memo": "September · sam 7.8 eBook reader released",
         "color": "#1B3A6B",
-        "image": "/images/history/history-2020_recommended.jpg"
+        "image": "/images/history/history-2020.jpg"
       },
       {
         "year": "2023",
@@ -332,19 +350,54 @@
   },
   "footer": {
     "familySite": "FAMILY SITE",
-    "info": [
-      "Company Info · Customer Center · Terms of Use · Privacy Policy"
+    "nav": [
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Business",
+        "href": "#biz"
+      },
+      {
+        "label": "History",
+        "href": "#history"
+      },
+      {
+        "label": "Sustainability",
+        "href": "#csr"
+      },
+      {
+        "label": "Projects",
+        "href": "#service"
+      },
+      {
+        "label": "Newsroom",
+        "href": "#vision"
+      },
+      {
+        "label": "Contact",
+        "href": "#"
+      }
     ],
-    "copyright": "© 2026 Class assignment mockup",
+    "info": [
+      "Kyobo Building, 1 Jong-ro, Jongno-gu, Seoul · CEO OOO · Business Reg. No. 000-00-00000",
+      "T. 02-000-0000 · E. contact@kyobo-concept.example"
+    ],
+    "legal": [
+      {
+        "label": "Privacy Policy",
+        "href": "#",
+        "strong": true
+      },
+      {
+        "label": "Terms of Use",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 KYOBO BOOK CENTRE. All rights reserved. (Class mockup)",
     "credits": [
-      "Photo credits",
-      "Hero 1·2·3 · Pexels · Pexels License",
-      "Business 01 · Wikimedia Commons Kyobo_bookstore,_Seoul.jpg · by Teemeah · CC BY-SA 4.0 · commons.wikimedia.org/wiki/File:Kyobo_bookstore,_Seoul.jpg",
-      "Business 02–05 · Pexels · Pexels License",
-      "Service 01 · Pexels · Pexels License",
-      "Service 02 · Pexels · Pexels License",
-      "Service 03 · Pexels · Pexels License",
-      "Company history 1980–2026 · Pexels · Pexels License"
+      "Photo credits · Business 01: 최광모 (Choi Gwang-mo), Wikimedia Commons, CC BY-SA 4.0 · All other photos: Pexels (Pexels License)"
     ],
     "top": "TOP"
   },

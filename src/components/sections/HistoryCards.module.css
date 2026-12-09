@@ -24,11 +24,11 @@
 .card {
   position: relative;
   display: flex;
-  flex: 0 0 clamp(280px, calc((100vw / var(--z) - var(--bleed) - 180px) / 4), 336px);
+  flex: 0 0 clamp(250px, calc((100vw / var(--z) - var(--bleed) - 180px) / 4.6), 290px);
   flex-direction: column;
-  aspect-ratio: 336 / 450;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
-  padding: 40px 34px;
+  padding: 30px 28px 28px 34px;
   color: #fff;
   scroll-snap-align: start;
 }
@@ -64,13 +64,13 @@
   z-index: 1;
 }
 .year {
-  font-size: 34px;
+  font-size: 28px;
   font-weight: 700;
   line-height: 1;
 }
 .title {
-  margin-top: 120px;
-  font-size: 28px;
+  margin-top: auto;
+  font-size: 22px;
   font-weight: 700;
   line-height: 1.4;
 }
@@ -78,9 +78,10 @@
   display: block;
 }
 .memo {
-  margin-top: auto;
-  color: #fff;
-  font-size: 14px;
+  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  line-height: 1.5;
   font-style: normal;
   font-weight: 500;
 }
@@ -89,7 +90,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-top: 40px;
+  margin-top: 32px;
 }
 .bar {
   position: relative;

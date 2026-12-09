@@ -4,6 +4,7 @@ import Container from '../common/Container'
 import SectionHead from '../common/SectionHead'
 import Button from '../common/Button'
 import FadeUp from '../common/FadeUp'
+import ImageSlot from '../common/ImageSlot'
 
 const CsrZigzag = ({ eyebrow, title, more, rows }) => {
   return (
@@ -16,11 +17,7 @@ const CsrZigzag = ({ eyebrow, title, more, rows }) => {
             className={`${styles.row}${i % 2 === 1 ? ` ${styles.reverse}` : ''}`}
           >
             <div className={styles.pic}>
-              <div className={`${styles.art} ${styles[row.tone]}`} aria-hidden="true">
-                {row.art.map((line) => (
-                  <span key={line}>{line}</span>
-                ))}
-              </div>
+              <ImageSlot src={row.image.src} alt={row.image.alt} className={styles.photo} />
               <div className={styles.cap}>
                 <b>{row.caption.title}</b>
                 <small>{row.caption.sub}</small>

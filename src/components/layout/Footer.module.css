@@ -1,6 +1,6 @@
 .footer {
   position: relative;
-  padding: 64px 0 90px;
+  padding: 64px 0 72px;
   background-color: var(--dark);
   color: var(--on-dark-2);
   font-size: 13px;
@@ -67,19 +67,38 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: flex-start;
   gap: 20px;
 }
-.f3 span {
+.info {
+  line-height: 1.75;
+}
+.info span {
   display: block;
+}
+.legal {
+  display: flex;
+  gap: 20px;
+}
+.legal a {
+  transition: color 0.2s;
+}
+.legal a:hover {
+  color: var(--on-dark);
+}
+.legal .strong {
+  color: var(--on-dark);
+  font-weight: 700;
 }
 
-.credits {
-  margin-top: 28px;
-  font-size: 13px;
-  line-height: 1.8;
+.copy {
+  margin-top: 36px;
+  color: #6E716D;
 }
-.credits span {
-  display: block;
+.credits {
+  margin-top: 6px;
+  color: #5C5F5B;
+  font-size: 12px;
 }
 
 @media (max-width: 1279px) {
@@ -136,9 +155,17 @@
     padding-top: 28px;
     border-top: 1px solid var(--on-dark-line);
   }
-  .credits {
+  .legal {
+    gap: 16px;
+  }
+  .copy {
     order: 4;
-    font-size: 12px;
+    margin-top: 24px;
+  }
+  .credits {
+    order: 5;
+    font-size: 11px;
+    line-height: 1.6;
   }
   .topBtn {
     top: -76px;

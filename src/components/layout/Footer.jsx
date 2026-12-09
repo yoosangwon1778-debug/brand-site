@@ -4,8 +4,9 @@ import styles from './Footer.module.css'
 import Container from '../common/Container'
 import Logo from '../common/Logo'
 
-const Footer = ({ logo, menus, familySite, info, copyright, credits, top }) => {
+const Footer = ({ logo, menus, nav, familySite, info, legal = [], copyright, credits = [], top }) => {
   const { t } = useTranslation()
+  const links = nav || menus
   const scrollToTop = () => {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' })
@@ -24,23 +25,28 @@ const Footer = ({ logo, menus, familySite, info, copyright, credits, top }) => {
           </div>
         </div>
         <nav className={styles.fnav} aria-label={t('a11y.footerNav')}>
-          {menus.map((menu) => (
-            <a key={menu.href} href={menu.href}>{menu.label}</a>
+          {links.map((link) => (
+            <a key={link.label} href={link.href}>{link.label}</a>
           ))}
         </nav>
         <div className={styles.f3}>
-          <p>
+          <p className={styles.info}>
             {info.map((line) => (
               <span key={line}>{line}</span>
             ))}
           </p>
-          <p>{copyright}</p>
+          <ul className={styles.legal}>
+            {legal.map((item) => (
+              <li key={item.label}>
+                <a href={item.href} className={item.strong ? styles.strong : undefined}>{item.label}</a>
+              </li>
+            ))}
+          </ul>
         </div>
-        <p className={styles.credits}>
-          {credits.map((line) => (
-            <span key={line}>{line}</span>
-          ))}
-        </p>
+        <p className={styles.copy}>{copyright}</p>
+        {credits.map((line) => (
+          <p key={line} className={styles.credits}>{line}</p>
+        ))}
       </Container>
     </footer>
   )

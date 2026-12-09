@@ -30,7 +30,8 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
     const d = (i - current + total) % total
     if (d === 0) return styles.center
     if (d === 1) return styles.right
-    return styles.left
+    if (d === total - 1) return styles.left
+    return d <= total / 2 ? styles.hideRight : styles.hideLeft
   }
 
   return (

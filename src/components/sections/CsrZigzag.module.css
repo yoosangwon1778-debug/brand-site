@@ -17,42 +17,15 @@
   color: #fff;
 }
 
-.art {
+.photo {
   position: absolute;
   inset: 0;
-  display: grid;
-  place-content: center;
-  padding: 40px 40px 120px;
-  font-family: var(--serif);
-  font-size: 28px;
-  line-height: 1.6;
-  text-align: center;
 }
-.art span {
-  display: block;
+.photo img {
+  transition: transform 1.2s cubic-bezier(0.2, 0.6, 0.2, 1);
 }
-.art::before {
-  content: '\201C';
-  display: block;
-  margin-bottom: -8px;
-  font-size: 2.6em;
-  line-height: 1;
-  color: var(--accent);
-}
-.light {
-  background:
-    repeating-linear-gradient(0deg, transparent 0 39px, rgba(31, 122, 69, 0.08) 39px 40px),
-    var(--board);
-  color: var(--ink);
-}
-.navy {
-  background:
-    radial-gradient(circle at 80% 20%, rgba(91, 168, 41, 0.25), transparent 55%),
-    var(--navy);
-  color: #fff;
-}
-.navy::before {
-  color: var(--vision-lime);
+.row:hover .photo img {
+  transform: scale(1.04);
 }
 
 .cap {
@@ -60,8 +33,8 @@
   left: 0;
   right: 0;
   bottom: 0;
-  padding: 26px 40px;
-  background-color: var(--dark);
+  padding: 64px 40px 26px;
+  background: linear-gradient(to top, rgba(14, 19, 16, 0.85), rgba(14, 19, 16, 0));
 }
 .cap b {
   display: block;
@@ -99,17 +72,8 @@
     aspect-ratio: auto;
     height: 320px;
   }
-  .art {
-    padding: 24px 24px 100px;
-    font-size: 24px;
-    line-height: 1.55;
-  }
-  .art::before {
-    margin-bottom: 0;
-    font-size: 2.1em;
-  }
   .cap {
-    padding: 18px 32px 20px;
+    padding: 48px 32px 20px;
   }
   .cap b {
     font-size: 21px;
@@ -148,22 +112,8 @@
   .pic {
     height: 220px;
   }
-  .art {
-    padding: 10px 20px 76px;
-    font-size: 19px;
-    line-height: 1.5;
-  }
-  .art span {
-    display: inline;
-  }
-  .art span + span::before {
-    content: " ";
-  }
-  .art::before {
-    font-size: 2.1em;
-  }
   .cap {
-    padding: 12px 20px 14px;
+    padding: 36px 20px 14px;
   }
   .cap b {
     font-size: 17px;

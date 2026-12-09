@@ -107,7 +107,7 @@
         "title": "도서사업",
         "desc": "매장은 누구나 편하게 머무는 문화 쉼터, 온라인몰은 편리하게 지식과 문화 콘텐츠를 만나는 곳입니다.",
         "image": {
-          "src": "/images/business/biz-01_recommended.jpg",
+          "src": "/images/business/biz-01.jpg",
           "alt": "교보문고 서울 매장 내부"
         }
       },
@@ -188,6 +188,22 @@
           "src": "/images/service/service-03.jpg",
           "alt": "객석을 향해 말하는 연사"
         }
+      },
+      {
+        "title": "카우리 테이블",
+        "desc": "광화문점 한가운데 5만 년 된 카우리 소나무 테이블, 누구나 앉아 읽는 자리",
+        "image": {
+          "src": "/images/service/service-04.jpg",
+          "alt": "긴 테이블에 앉아 책을 읽는 사람들"
+        }
+      },
+      {
+        "title": "작가와의 만남",
+        "desc": "신간 출간에 맞춰 작가와 독자가 직접 만나는 사인회·북토크",
+        "image": {
+          "src": "/images/service/service-05.jpg",
+          "alt": "작가의 이야기를 들으며 책을 펼친 독자들"
+        }
       }
     ],
     "startIndex": 1
@@ -201,11 +217,10 @@
     },
     "rows": [
       {
-        "art": [
-          "손으로 쓰는",
-          "한 줄의 힘"
-        ],
-        "tone": "light",
+        "image": {
+          "src": "/images/csr/csr-01.jpg",
+          "alt": "원고지에 손글씨를 쓰는 손"
+        },
         "caption": {
           "title": "손글쓰기 문화 확산 캠페인",
           "sub": "손글씨 공모전"
@@ -218,10 +233,10 @@
         }
       },
       {
-        "art": [
-          "책이 닿지 않는 곳까지"
-        ],
-        "tone": "navy",
+        "image": {
+          "src": "/images/csr/csr-02.jpg",
+          "alt": "밝은 어린이 도서관 내부"
+        },
         "caption": {
           "title": "행복 Dream 도서관",
           "sub": "독서 환경 취약 아동 지원"
@@ -255,7 +270,11 @@
         "href": "#",
         "variant": "outlineLight"
       }
-    ]
+    ],
+    "image": {
+      "src": "/images/vision/vision-bg.jpg",
+      "alt": ""
+    }
   },
   "history": {
     "eyebrow": "HISTORY",
@@ -284,7 +303,7 @@
         ],
         "memo": "2월 시행",
         "color": "#1B3A6B",
-        "image": "/images/history/history-2013_recommended.jpg"
+        "image": "/images/history/history-2013.jpg"
       },
       {
         "year": "2015",
@@ -305,7 +324,7 @@
         ],
         "memo": "9월 eBook 단말기 sam 7.8 출시",
         "color": "#1B3A6B",
-        "image": "/images/history/history-2020_recommended.jpg"
+        "image": "/images/history/history-2020.jpg"
       },
       {
         "year": "2023",
@@ -331,19 +350,54 @@
   },
   "footer": {
     "familySite": "FAMILY SITE",
-    "info": [
-      "회사 정보 · 고객센터 · 이용약관 · 개인정보처리방침"
+    "nav": [
+      {
+        "label": "회사소개",
+        "href": "#about"
+      },
+      {
+        "label": "사업영역",
+        "href": "#biz"
+      },
+      {
+        "label": "연혁",
+        "href": "#history"
+      },
+      {
+        "label": "지속가능경영",
+        "href": "#csr"
+      },
+      {
+        "label": "프로젝트",
+        "href": "#service"
+      },
+      {
+        "label": "홍보센터",
+        "href": "#vision"
+      },
+      {
+        "label": "문의",
+        "href": "#"
+      }
     ],
-    "copyright": "© 2026 과제용 시안",
+    "info": [
+      "서울특별시 종로구 종로 1, 교보빌딩 · 대표이사 OOO · 사업자등록번호 000-00-00000",
+      "T. 02-000-0000 · E. contact@kyobo-concept.example"
+    ],
+    "legal": [
+      {
+        "label": "개인정보처리방침",
+        "href": "#",
+        "strong": true
+      },
+      {
+        "label": "이용약관",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 KYOBO BOOK CENTRE. All rights reserved. (수업용 시안)",
     "credits": [
-      "사진 출처",
-      "히어로 1·2·3 · Pexels · Pexels 라이선스",
-      "비즈니스 01 · 위키미디어 커먼즈 Kyobo_bookstore,_Seoul.jpg · 작가 Teemeah · CC BY-SA 4.0 · commons.wikimedia.org/wiki/File:Kyobo_bookstore,_Seoul.jpg",
-      "비즈니스 02~05 · Pexels · Pexels 라이선스",
-      "서비스 01 · Pexels · Pexels 라이선스",
-      "서비스 02 · Pexels · Pexels 라이선스",
-      "서비스 03 · Pexels · Pexels 라이선스",
-      "회사 연혁 1980~2026 · Pexels · Pexels 라이선스"
+      "사진 출처 · 비즈니스 01: 최광모, Wikimedia Commons, CC BY-SA 4.0 · 그 외 사진: Pexels (Pexels 라이선스)"
     ],
     "top": "TOP"
   },

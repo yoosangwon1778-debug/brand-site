@@ -57,7 +57,7 @@ export const business = {
       en: 'Books',
       title: '도서사업',
       desc: '매장은 누구나 편하게 머무는 문화 쉼터, 온라인몰은 편리하게 지식과 문화 콘텐츠를 만나는 곳입니다.',
-      image: { src: '/images/business/biz-01_recommended.jpg', alt: '교보문고 서울 매장 내부' },
+      image: { src: '/images/business/biz-01.jpg', alt: '교보문고 서울 매장 내부' },
     },
     {
       no: '02',
@@ -159,9 +159,9 @@ export const history = {
   more: { label: '연혁 전체 보기 →', href: '#' },
   items: [
     { year: '1980', title: ['광화문에', '서점을 열다'], memo: '"사람은 책을 만들고 책은 사람을 만든다"', color: '#1F7A45', image: '/images/history/history-1980_recommended.jpg' },
-    { year: '2013', title: ['국내 최초', 'eBook 회원제', "서비스 'sam'"], memo: '2월 시행', color: '#1B3A6B', image: '/images/history/history-2013_recommended.jpg' },
+    { year: '2013', title: ['국내 최초', 'eBook 회원제', "서비스 'sam'"], memo: '2월 시행', color: '#1B3A6B', image: '/images/history/history-2013.jpg' },
     { year: '2015', title: ['광화문점 리뉴얼,', '교보아트스페이스', '개관'], memo: '11월 카우리 테이블 설치', color: '#1F7A45', image: '/images/history/history-2015_recommended.jpg' },
-    { year: '2020', title: ['창립', '40주년'], memo: '9월 eBook 단말기 sam 7.8 출시', color: '#1B3A6B', image: '/images/history/history-2020_recommended.jpg' },
+    { year: '2020', title: ['창립', '40주년'], memo: '9월 eBook 단말기 sam 7.8 출시', color: '#1B3A6B', image: '/images/history/history-2020.jpg' },
     { year: '2023', title: ['교보문고·', '교보핫트랙스', '법인 통합'], memo: '7월', color: '#1F7A45', image: '/images/history/history-2023_recommended.jpg' },
     { year: '2026', title: ['수원점 오픈'], memo: '7월 · KCSI 대형서점·온라인서점 동시 1위', color: '#1B3A6B', image: '/images/history/history-2026_recommended.jpg' },
   ],
