@@ -54,6 +54,7 @@ const ServiceCarousel = ({ eyebrow, title, tagLabel, cards, startIndex = 0 }) =>
               <span className={styles.tagName}>{card.title}</span>
             </span>
             <div className={styles.desc}>
+              <span className={styles.descNo}>{tagLabel} {pad(i + 1)}</span>
               <b>{card.title}</b>
               {card.desc}
             </div>
