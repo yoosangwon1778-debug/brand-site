@@ -3,7 +3,7 @@
   height: calc(100vh / var(--z));
   height: calc(100svh / var(--z));
   min-height: 640px;
-  max-height: 1200px;
+  max-height: 980px;
   padding: 0;
   overflow: hidden;
   background-color: var(--dark);
