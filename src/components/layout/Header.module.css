@@ -15,14 +15,43 @@
 }
 .header::before {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent);
+  transition: opacity 0.3s;
 }
 .header::after {
   background-color: var(--dark);
   opacity: 0;
-  transition: opacity 0.3s;
+  transition: opacity 0.3s, background-color 0.3s;
 }
 .solid::after {
   opacity: 1;
+}
+
+.header.light::before {
+  opacity: 0;
+}
+.header.light::after {
+  opacity: 1;
+  background-color: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.light .nav,
+.light .util,
+.light .inner > a {
+  color: var(--ink);
+}
+.light .inner > a > i {
+  box-shadow: 14px 0 0 var(--ink);
+}
+.light .nav a:hover,
+.light .nav a:focus-visible {
+  border-color: var(--ink);
+}
+.light .burger span {
+  background-color: var(--ink);
+}
+.light .lang button:focus-visible,
+.light .burger:focus-visible {
+  outline-color: var(--ink);
 }
 
 .inner {
@@ -30,6 +59,17 @@
   align-items: center;
   gap: 40px;
   height: 92px;
+  transition: height 0.3s;
+}
+.nav,
+.util,
+.inner > a {
+  transition: color 0.3s;
+}
+@media (min-width: 1280px) {
+  .light .inner {
+    height: 68px;
+  }
 }
 
 .nav {

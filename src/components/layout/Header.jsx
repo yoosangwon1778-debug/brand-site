@@ -47,7 +47,7 @@ const Header = ({ logo, menus, menuButtons = [], copyright }) => {
     }
   }, [menuOpen])
 
-  const headerClass = `${styles.header}${solid || menuOpen ? ` ${styles.solid}` : ''}`
+  const headerClass = `${styles.header}${menuOpen ? ` ${styles.solid}` : solid ? ` ${styles.light}` : ''}`
   const close = () => setMenuOpen(false)
 
   const langSwitch = (
