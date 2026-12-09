@@ -44,9 +44,10 @@
 }
 .number {
   color: var(--green);
-  font-size: 56px;
+  font-size: 80px;
   font-weight: 700;
   line-height: 1;
+  letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
 }
 .srOnly {
@@ -58,9 +59,10 @@
   white-space: nowrap;
 }
 .number small {
-  margin-left: 6px;
+  margin-left: 8px;
   color: var(--ink);
-  font-size: 20px;
+  font-size: 22px;
+  letter-spacing: 0;
 }
 .label {
   display: block;
@@ -97,7 +99,7 @@
     padding-top: 24px;
   }
   .number {
-    font-size: 44px;
+    font-size: 56px;
   }
   .number small {
     font-size: 16px;
@@ -147,7 +149,7 @@
     padding: 20px 0 22px;
   }
   .number {
-    font-size: 34px;
+    font-size: 40px;
   }
   .number small {
     margin-left: 5px;
