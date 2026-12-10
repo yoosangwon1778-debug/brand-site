@@ -27,6 +27,50 @@
 }
 .slide img {
   object-position: center 70%;
+  transform: scale(1.08);
+}
+.on img {
+  animation: zoom 6s linear both;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(1);
+  }
+}
+
+.rise {
+  animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+.riseLate {
+  animation-delay: 0.75s;
+}
+.mask {
+  overflow: hidden;
+  padding-bottom: 0.06em;
+}
+.lineIn {
+  display: block;
+  animation: lineUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+@keyframes lineUp {
+  from {
+    transform: translateY(105%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide img,
+  .on img {
+    transform: none;
+  }
 }
 
 .copy {
