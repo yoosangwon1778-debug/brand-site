@@ -131,6 +131,7 @@
   .title {
     margin: 16px 0 28px;
     font-size: 28px;
+    text-wrap: balance;
   }
   .text {
     order: 1;
