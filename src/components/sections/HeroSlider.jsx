@@ -52,13 +52,19 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
 
       <div className={styles.copy}>
         <Container>
-          <Eyebrow light>{eyebrow}</Eyebrow>
+          <div className={styles.rise}>
+            <Eyebrow light>{eyebrow}</Eyebrow>
+          </div>
           <h1 className={styles.title}>
-            {title.map((line) => (
-              <span key={line} className={styles.line}>{line}</span>
+            {title.map((line, i) => (
+              <span key={line} className={`${styles.line} ${styles.mask}`}>
+                <span className={styles.lineIn} style={{ animationDelay: `${0.35 + i * 0.15}s` }}>
+                  {line}
+                </span>
+              </span>
             ))}
           </h1>
-          <p className={styles.desc}>
+          <p className={`${styles.desc} ${styles.rise} ${styles.riseLate}`}>
             {desc.map((line) => (
               <span key={line} className={styles.line}>{line}</span>
             ))}
