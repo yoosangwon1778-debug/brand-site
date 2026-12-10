@@ -1,6 +1,5 @@
 {
   "title": "교보문고 회사소개",
-  "notice": "과제용 콘셉트 시안 · 교보문고 공식 사이트가 아닙니다 · 내용은 교보문고 회사소개 페이지를 참고했습니다",
   "logo": "교보문고",
   "menus": [
     {
@@ -92,173 +91,7 @@
     ],
     "note": "수상 내역은 2026년 기준"
   },
-  "business": {
-    "eyebrow": "BUSINESS",
-    "title": "비즈니스",
-    "more": {
-      "label": "전체 사업 보기 →",
-      "href": "#"
-    },
-    "items": [
-      {
-        "no": "01",
-        "spine": "#1F7A45",
-        "en": "Books",
-        "title": "도서사업",
-        "desc": "매장은 누구나 편하게 머무는 문화 쉼터, 온라인몰은 편리하게 지식과 문화 콘텐츠를 만나는 곳입니다.",
-        "image": {
-          "src": "/images/business/biz-01.jpg",
-          "alt": "교보문고 서울 매장 내부"
-        }
-      },
-      {
-        "no": "02",
-        "spine": "linear-gradient(135deg, #46872A, #1F7A45)",
-        "en": "Hottracks · 문보장",
-        "title": "문구·음반 유통",
-        "desc": "핫트랙스와 문보장에서 문구, 기프트, 음반 등 일상의 취향을 만납니다.",
-        "image": {
-          "src": "/images/business/biz-02.jpg",
-          "alt": "층층이 쌓인 스프링 노트"
-        }
-      },
-      {
-        "no": "03",
-        "spine": "radial-gradient(circle at 70% 30%, #2F8F5B, #0E1A14 70%)",
-        "en": "eBook · sam",
-        "title": "전자책",
-        "desc": "국내 최초 전자책 구독서비스 'sam'부터 오디오북, 전자도서관까지 스마트한 독서를 이끕니다.",
-        "image": {
-          "src": "/images/business/biz-03.jpg",
-          "alt": "손에 든 전자책 단말기"
-        }
-      },
-      {
-        "no": "04",
-        "spine": "radial-gradient(circle at 30% 40%, #4F6FA8, #13284C 75%)",
-        "en": "Publishing · 북다",
-        "title": "출판",
-        "desc": "베스트셀러와 300여 종이 넘는 콘텐츠를 낸 경험으로 문화 전문 출판 브랜드 '북다'를 운영합니다.",
-        "image": {
-          "src": "/images/business/biz-04.jpg",
-          "alt": "원고에 교정 표시를 하는 손"
-        }
-      },
-      {
-        "no": "05",
-        "spine": "#1B3A6B",
-        "en": "Reading Tree",
-        "title": "독서 컨설팅",
-        "desc": "교보문고 리딩트리가 기업의 가치와 역량에 맞춘 독서 경영 컨설팅을 제공합니다.",
-        "image": {
-          "src": "/images/business/biz-05.jpg",
-          "alt": "둘러앉아 함께 책 읽는 모임"
-        }
-      }
-    ]
-  },
-  "service": {
-    "eyebrow": "SERVICE",
-    "title": [
-      "서점에서 시작해,",
-      "지식에서 문화로 넓어지는 경험"
-    ],
-    "tagLabel": "SERVICE",
-    "cards": [
-      {
-        "title": "바로드림",
-        "desc": "온라인에서 주문하고 매장에서 바로 찾는 픽업 서비스",
-        "image": {
-          "src": "/images/service/service-01.jpg",
-          "alt": "영수증과 종이봉투를 건네는 직원"
-        }
-      },
-      {
-        "title": "교보아트스페이스",
-        "desc": "2015년 문을 연 '서점 속 예술공간', 누구나 무료로 관람",
-        "image": {
-          "src": "/images/service/service-02_recommended.jpg",
-          "alt": "흰 벽 갤러리를 둘러보는 관람객"
-        }
-      },
-      {
-        "title": "강연 프로그램",
-        "desc": "대표 강연 브랜드 '보라쇼', '명강의 Big10', '트렌드 프리뷰'",
-        "image": {
-          "src": "/images/service/service-03.jpg",
-          "alt": "객석을 향해 말하는 연사"
-        }
-      },
-      {
-        "title": "카우리 테이블",
-        "desc": "광화문점 한가운데 5만 년 된 카우리 소나무 테이블, 누구나 앉아 읽는 자리",
-        "image": {
-          "src": "/images/service/service-04.jpg",
-          "alt": "긴 테이블에 앉아 책을 읽는 사람들"
-        }
-      },
-      {
-        "title": "작가와의 만남",
-        "desc": "신간 출간에 맞춰 작가와 독자가 직접 만나는 사인회·북토크",
-        "image": {
-          "src": "/images/service/service-05.jpg",
-          "alt": "작가의 이야기를 들으며 책을 펼친 독자들"
-        }
-      }
-    ],
-    "startIndex": 0
-  },
-  "csr": {
-    "eyebrow": "SOCIAL CONTRIBUTION",
-    "title": "사회공헌",
-    "more": {
-      "label": "사회공헌 더 보기 →",
-      "href": "#"
-    },
-    "rows": [
-      {
-        "image": {
-          "src": "/images/csr/csr-01.jpg",
-          "alt": "원고지에 손글씨를 쓰는 손"
-        },
-        "caption": {
-          "title": "손글쓰기 문화 확산 캠페인",
-          "sub": "손글씨 공모전"
-        },
-        "heading": "손글씨의 가치를 다시 쓰다",
-        "text": "손글씨가 낯설고 어려운 시대, 교보문고는 손글씨 공모전을 통해 아름다운 손글씨 문화를 넓히고 있습니다.",
-        "button": {
-          "label": "자세히 보기 →",
-          "href": "#"
-        }
-      },
-      {
-        "image": {
-          "src": "/images/csr/csr-02.jpg",
-          "alt": "밝은 어린이 도서관 내부"
-        },
-        "caption": {
-          "title": "행복 Dream 도서관",
-          "sub": "독서 환경 취약 아동 지원"
-        },
-        "heading": "지식과 나눔의 선순환",
-        "text": "SK이노베이션, 세이브더칠드런과 함께 독서 환경이 어려운 아이들을 위한 '행복 Dream 도서관'을 운영하고, 문구 기부로 나눔을 이어 갑니다.",
-        "button": {
-          "label": "자세히 보기 →",
-          "href": "#"
-        }
-      }
-    ]
-  },
   "vision": {
-    "tag": "VISION",
-    "en": "Books & Beyond",
-    "title": "고객가치를 확대하는 지식문화 선도기업",
-    "values": [
-      "도전과 창의",
-      "고객 중심",
-      "정직과 성실"
-    ],
     "buttons": [
       {
         "label": "가까운 매장 찾기 →",
@@ -269,82 +102,6 @@
         "label": "온라인으로 둘러보기 →",
         "href": "#",
         "variant": "outlineLight"
-      }
-    ],
-    "image": {
-      "src": "/images/vision/vision-bg.jpg",
-      "alt": ""
-    }
-  },
-  "history": {
-    "eyebrow": "HISTORY",
-    "title": "회사 연혁",
-    "more": {
-      "label": "연혁 전체 보기 →",
-      "href": "#"
-    },
-    "items": [
-      {
-        "year": "1980",
-        "title": [
-          "광화문에",
-          "서점을 열다"
-        ],
-        "memo": "\"사람은 책을 만들고 책은 사람을 만든다\"",
-        "color": "#1F7A45",
-        "image": "/images/history/history-1980_recommended.jpg"
-      },
-      {
-        "year": "2013",
-        "title": [
-          "국내 최초",
-          "eBook 회원제",
-          "서비스 'sam'"
-        ],
-        "memo": "2월 시행",
-        "color": "#1B3A6B",
-        "image": "/images/history/history-2013.jpg"
-      },
-      {
-        "year": "2015",
-        "title": [
-          "광화문점 리뉴얼,",
-          "교보아트스페이스",
-          "개관"
-        ],
-        "memo": "11월 카우리 테이블 설치",
-        "color": "#1F7A45",
-        "image": "/images/history/history-2015_recommended.jpg"
-      },
-      {
-        "year": "2020",
-        "title": [
-          "창립",
-          "40주년"
-        ],
-        "memo": "9월 eBook 단말기 sam 7.8 출시",
-        "color": "#1B3A6B",
-        "image": "/images/history/history-2020.jpg"
-      },
-      {
-        "year": "2023",
-        "title": [
-          "교보문고·",
-          "교보핫트랙스",
-          "법인 통합"
-        ],
-        "memo": "7월",
-        "color": "#1F7A45",
-        "image": "/images/history/history-2023_recommended.jpg"
-      },
-      {
-        "year": "2026",
-        "title": [
-          "수원점 오픈"
-        ],
-        "memo": "7월 · KCSI 대형서점·온라인서점 동시 1위",
-        "color": "#1B3A6B",
-        "image": "/images/history/history-2026_recommended.jpg"
       }
     ]
   },
@@ -397,7 +154,7 @@
     ],
     "copyright": "© 2026 KYOBO BOOK CENTRE. All rights reserved. (수업용 시안)",
     "credits": [
-      "사진 출처 · 비즈니스 01: 최광모, Wikimedia Commons, CC BY-SA 4.0 · 그 외 사진: Pexels (Pexels 라이선스)"
+      "사진 출처 · Pexels (Pexels 라이선스)"
     ],
     "top": "TOP"
   },
@@ -412,13 +169,6 @@
     "play": "재생",
     "prev": "이전",
     "next": "다음",
-    "prevBiz": "이전 사업",
-    "nextBiz": "다음 사업",
-    "autoPause": "자동 넘김 멈춤",
-    "autoPlay": "자동 넘김 재생",
-    "historyList": "회사 연혁, 옆으로 스크롤해서 더 보기",
-    "prevHistory": "이전 연혁",
-    "nextHistory": "다음 연혁",
     "footerNav": "푸터 메뉴",
     "toTop": "맨 위로"
   }
