@@ -91,6 +91,71 @@
     ],
     "note": "Awards as of 2026"
   },
+  "business": {
+    "eyebrow": "BUSINESS",
+    "title": "Business",
+    "more": {
+      "label": "View all businesses →",
+      "href": "#"
+    },
+    "items": [
+      {
+        "no": "01",
+        "spine": "#1F7A45",
+        "en": "Books",
+        "title": "Books",
+        "desc": "Our stores are cultural resting places where anyone can stay comfortably, and our online mall is where you conveniently meet knowledge and cultural content.",
+        "image": {
+          "src": "/images/business/biz-01.jpg",
+          "alt": "Inside a Kyobo Book Centre store in Seoul"
+        }
+      },
+      {
+        "no": "02",
+        "spine": "linear-gradient(135deg, #46872A, #1F7A45)",
+        "en": "Hottracks · Munbojang",
+        "title": "Stationery & Music Retail",
+        "desc": "At Hottracks and Munbojang, discover everyday tastes in stationery, gifts, and music.",
+        "image": {
+          "src": "/images/business/biz-02.jpg",
+          "alt": "A stack of spiral notebooks"
+        }
+      },
+      {
+        "no": "03",
+        "spine": "radial-gradient(circle at 70% 30%, #2F8F5B, #0E1A14 70%)",
+        "en": "eBook · sam",
+        "title": "eBooks",
+        "desc": "From 'sam', Korea's first eBook subscription service, to audiobooks and digital libraries, we lead smart reading.",
+        "image": {
+          "src": "/images/business/biz-03.jpg",
+          "alt": "An e-reader held in hand"
+        }
+      },
+      {
+        "no": "04",
+        "spine": "radial-gradient(circle at 30% 40%, #4F6FA8, #13284C 75%)",
+        "en": "Publishing · Bookda",
+        "title": "Publishing",
+        "desc": "Drawing on experience publishing bestsellers and more than 300 titles, we run 'Bookda', a culture-focused publishing brand.",
+        "image": {
+          "src": "/images/business/biz-04.jpg",
+          "alt": "A hand marking corrections on a manuscript"
+        }
+      },
+      {
+        "no": "05",
+        "spine": "#1B3A6B",
+        "en": "Reading Tree",
+        "title": "Reading Consulting",
+        "desc": "Kyobo Reading Tree provides reading-management consulting tailored to each company's values and capabilities.",
+        "image": {
+          "src": "/images/business/biz-05.jpg",
+          "alt": "A group reading books together in a circle"
+        }
+      }
+    ]
+  },
   "vision": {
     "buttons": [
       {
