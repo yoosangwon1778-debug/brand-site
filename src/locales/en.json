@@ -156,6 +156,57 @@
       }
     ]
   },
+  "service": {
+    "eyebrow": "SERVICE",
+    "title": [
+      "Starting from a bookstore,",
+      "an experience that grows from knowledge into culture"
+    ],
+    "tagLabel": "SERVICE",
+    "cards": [
+      {
+        "title": "Baro Dream",
+        "desc": "A pickup service: order online and collect right away at the store",
+        "image": {
+          "src": "/images/service/service-01.jpg",
+          "alt": "A staff member handing over a receipt and a paper bag"
+        }
+      },
+      {
+        "title": "Kyobo Art Space",
+        "desc": "An 'art space inside a bookstore' opened in 2015, free for everyone to visit",
+        "image": {
+          "src": "/images/service/service-02_recommended.jpg",
+          "alt": "Visitors looking around a white-walled gallery"
+        }
+      },
+      {
+        "title": "Lecture Programs",
+        "desc": "Signature lecture brands 'Bora Show', 'Big10 Great Lectures', and 'Trend Preview'",
+        "image": {
+          "src": "/images/service/service-03.jpg",
+          "alt": "A speaker talking to the audience"
+        }
+      },
+      {
+        "title": "Kauri Table",
+        "desc": "A 50,000-year-old kauri wood table at the heart of the Gwanghwamun store, open to every reader",
+        "image": {
+          "src": "/images/service/service-04.jpg",
+          "alt": "People reading at a long table"
+        }
+      },
+      {
+        "title": "Meet the Author",
+        "desc": "Book signings and book talks where authors and readers meet in person",
+        "image": {
+          "src": "/images/service/service-05.jpg",
+          "alt": "Readers with open books listening to an author"
+        }
+      }
+    ],
+    "startIndex": 0
+  },
   "vision": {
     "buttons": [
       {
@@ -235,6 +286,8 @@
     "prev": "Previous",
     "next": "Next",
     "footerNav": "Footer menu",
-    "toTop": "Back to top"
+    "toTop": "Back to top",
+    "autoPause": "Pause auto-advance",
+    "autoPlay": "Play auto-advance"
   }
 }

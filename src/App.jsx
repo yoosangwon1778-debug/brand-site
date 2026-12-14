@@ -4,6 +4,7 @@ import Header from './components/layout/Header'
 import HeroSlider from './components/sections/HeroSlider'
 import AboutStats from './components/sections/AboutStats'
 import BusinessTabs from './components/sections/BusinessTabs'
+import ServiceCarousel from './components/sections/ServiceCarousel'
 import Container from './components/common/Container'
 import Footer from './components/layout/Footer'
 
@@ -27,7 +28,7 @@ const App = () => {
         <HeroSlider {...get('hero')} />
         <AboutStats {...get('about')} />
         <BusinessTabs {...get('business')} />
-        <section id="service"><Container>Service</Container></section>
+        <ServiceCarousel {...get('service')} />
         <section id="csr"><Container>CSR</Container></section>
         <section id="vision"><Container>Vision</Container></section>
         <section id="history"><Container>History</Container></section>

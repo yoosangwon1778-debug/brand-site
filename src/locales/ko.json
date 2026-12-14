@@ -156,6 +156,57 @@
       }
     ]
   },
+  "service": {
+    "eyebrow": "SERVICE",
+    "title": [
+      "서점에서 시작해,",
+      "지식에서 문화로 넓어지는 경험"
+    ],
+    "tagLabel": "SERVICE",
+    "cards": [
+      {
+        "title": "바로드림",
+        "desc": "온라인에서 주문하고 매장에서 바로 찾는 픽업 서비스",
+        "image": {
+          "src": "/images/service/service-01.jpg",
+          "alt": "영수증과 종이봉투를 건네는 직원"
+        }
+      },
+      {
+        "title": "교보아트스페이스",
+        "desc": "2015년 문을 연 '서점 속 예술공간', 누구나 무료로 관람",
+        "image": {
+          "src": "/images/service/service-02_recommended.jpg",
+          "alt": "흰 벽 갤러리를 둘러보는 관람객"
+        }
+      },
+      {
+        "title": "강연 프로그램",
+        "desc": "대표 강연 브랜드 '보라쇼', '명강의 Big10', '트렌드 프리뷰'",
+        "image": {
+          "src": "/images/service/service-03.jpg",
+          "alt": "객석을 향해 말하는 연사"
+        }
+      },
+      {
+        "title": "카우리 테이블",
+        "desc": "광화문점 한가운데 5만 년 된 카우리 소나무 테이블, 누구나 앉아 읽는 자리",
+        "image": {
+          "src": "/images/service/service-04.jpg",
+          "alt": "긴 테이블에 앉아 책을 읽는 사람들"
+        }
+      },
+      {
+        "title": "작가와의 만남",
+        "desc": "신간 출간에 맞춰 작가와 독자가 직접 만나는 사인회·북토크",
+        "image": {
+          "src": "/images/service/service-05.jpg",
+          "alt": "작가의 이야기를 들으며 책을 펼친 독자들"
+        }
+      }
+    ],
+    "startIndex": 0
+  },
   "vision": {
     "buttons": [
       {
@@ -235,6 +286,8 @@
     "prev": "이전",
     "next": "다음",
     "footerNav": "푸터 메뉴",
-    "toTop": "맨 위로"
+    "toTop": "맨 위로",
+    "autoPause": "자동 넘김 멈춤",
+    "autoPlay": "자동 넘김 재생"
   }
 }
