@@ -207,6 +207,48 @@
     ],
     "startIndex": 0
   },
+  "csr": {
+    "eyebrow": "SOCIAL CONTRIBUTION",
+    "title": "Social Impact",
+    "more": {
+      "label": "More on social impact →",
+      "href": "#"
+    },
+    "rows": [
+      {
+        "image": {
+          "src": "/images/csr/csr-01.jpg",
+          "alt": "A hand writing on manuscript paper"
+        },
+        "caption": {
+          "title": "Handwriting Culture Campaign",
+          "sub": "Handwriting contest"
+        },
+        "heading": "Rewriting the value of handwriting",
+        "text": "In an age when handwriting feels unfamiliar and difficult, Kyobo Book Centre is spreading a beautiful handwriting culture through its handwriting contest.",
+        "button": {
+          "label": "Learn more →",
+          "href": "#"
+        }
+      },
+      {
+        "image": {
+          "src": "/images/csr/csr-02.jpg",
+          "alt": "Inside a bright children's library"
+        },
+        "caption": {
+          "title": "Happy Dream Library",
+          "sub": "Support for children with limited access to reading"
+        },
+        "heading": "A virtuous cycle of knowledge and sharing",
+        "text": "Together with SK Innovation and Save the Children, we run 'Happy Dream Library' for children in difficult reading environments, and continue sharing through stationery donations.",
+        "button": {
+          "label": "Learn more →",
+          "href": "#"
+        }
+      }
+    ]
+  },
   "vision": {
     "buttons": [
       {

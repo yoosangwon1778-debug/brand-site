@@ -207,6 +207,48 @@
     ],
     "startIndex": 0
   },
+  "csr": {
+    "eyebrow": "SOCIAL CONTRIBUTION",
+    "title": "사회공헌",
+    "more": {
+      "label": "사회공헌 더 보기 →",
+      "href": "#"
+    },
+    "rows": [
+      {
+        "image": {
+          "src": "/images/csr/csr-01.jpg",
+          "alt": "원고지에 손글씨를 쓰는 손"
+        },
+        "caption": {
+          "title": "손글쓰기 문화 확산 캠페인",
+          "sub": "손글씨 공모전"
+        },
+        "heading": "손글씨의 가치를 다시 쓰다",
+        "text": "손글씨가 낯설고 어려운 시대, 교보문고는 손글씨 공모전을 통해 아름다운 손글씨 문화를 넓히고 있습니다.",
+        "button": {
+          "label": "자세히 보기 →",
+          "href": "#"
+        }
+      },
+      {
+        "image": {
+          "src": "/images/csr/csr-02.jpg",
+          "alt": "밝은 어린이 도서관 내부"
+        },
+        "caption": {
+          "title": "행복 Dream 도서관",
+          "sub": "독서 환경 취약 아동 지원"
+        },
+        "heading": "지식과 나눔의 선순환",
+        "text": "SK이노베이션, 세이브더칠드런과 함께 독서 환경이 어려운 아이들을 위한 '행복 Dream 도서관'을 운영하고, 문구 기부로 나눔을 이어 갑니다.",
+        "button": {
+          "label": "자세히 보기 →",
+          "href": "#"
+        }
+      }
+    ]
+  },
   "vision": {
     "buttons": [
       {

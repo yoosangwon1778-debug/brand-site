@@ -5,6 +5,7 @@ import HeroSlider from './components/sections/HeroSlider'
 import AboutStats from './components/sections/AboutStats'
 import BusinessTabs from './components/sections/BusinessTabs'
 import ServiceCarousel from './components/sections/ServiceCarousel'
+import CsrZigzag from './components/sections/CsrZigzag'
 import Container from './components/common/Container'
 import Footer from './components/layout/Footer'
 
@@ -29,7 +30,7 @@ const App = () => {
         <AboutStats {...get('about')} />
         <BusinessTabs {...get('business')} />
         <ServiceCarousel {...get('service')} />
-        <section id="csr"><Container>CSR</Container></section>
+        <CsrZigzag {...get('csr')} />
         <section id="vision"><Container>Vision</Container></section>
         <section id="history"><Container>History</Container></section>
       </main>
