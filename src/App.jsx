@@ -6,6 +6,7 @@ import AboutStats from './components/sections/AboutStats'
 import BusinessTabs from './components/sections/BusinessTabs'
 import ServiceCarousel from './components/sections/ServiceCarousel'
 import CsrZigzag from './components/sections/CsrZigzag'
+import VisionBand from './components/sections/VisionBand'
 import Container from './components/common/Container'
 import Footer from './components/layout/Footer'
 
@@ -31,7 +32,7 @@ const App = () => {
         <BusinessTabs {...get('business')} />
         <ServiceCarousel {...get('service')} />
         <CsrZigzag {...get('csr')} />
-        <section id="vision"><Container>Vision</Container></section>
+        <VisionBand {...vision} />
         <section id="history"><Container>History</Container></section>
       </main>
       <Footer logo={t('logo')} menus={menus} {...footer} />

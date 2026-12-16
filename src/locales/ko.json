@@ -261,7 +261,19 @@
         "href": "#",
         "variant": "outlineLight"
       }
-    ]
+    ],
+    "tag": "VISION",
+    "en": "Books & Beyond",
+    "title": "고객가치를 확대하는 지식문화 선도기업",
+    "values": [
+      "도전과 창의",
+      "고객 중심",
+      "정직과 성실"
+    ],
+    "image": {
+      "src": "/images/vision/vision-bg.jpg",
+      "alt": ""
+    }
   },
   "footer": {
     "familySite": "FAMILY SITE",

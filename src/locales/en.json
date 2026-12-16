@@ -261,7 +261,19 @@
         "href": "#",
         "variant": "outlineLight"
       }
-    ]
+    ],
+    "tag": "VISION",
+    "en": "Books & Beyond",
+    "title": "A leading knowledge-culture company that expands customer value",
+    "values": [
+      "Challenge & Creativity",
+      "Customer Focus",
+      "Honesty & Integrity"
+    ],
+    "image": {
+      "src": "/images/vision/vision-bg.jpg",
+      "alt": ""
+    }
   },
   "footer": {
     "familySite": "FAMILY SITE",

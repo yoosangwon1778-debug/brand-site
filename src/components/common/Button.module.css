@@ -33,6 +33,7 @@
   background-color: var(--night);
   color: #fff;
 }
+
 .outlineLight:hover,
 .outlineLight:focus-visible {
   background-color: #fff;
