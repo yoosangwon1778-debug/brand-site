@@ -76,6 +76,15 @@ section {
   transform: none;
 }
 
+main,
+footer {
+  transition: opacity 0.25s;
+}
+.lang-fade main,
+.lang-fade footer {
+  opacity: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

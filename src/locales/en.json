@@ -277,6 +277,7 @@
   },
   "footer": {
     "familySite": "FAMILY SITE",
+    "familySites": ["Kyobo Book Centre", "Kyobo Hottracks", "Kyobo Art Space", "sam"],
     "nav": [
       {
         "label": "About",
@@ -342,6 +343,81 @@
     "footerNav": "Footer menu",
     "toTop": "Back to top",
     "autoPause": "Pause auto-advance",
-    "autoPlay": "Play auto-advance"
+    "autoPlay": "Play auto-advance",
+    "historyList": "Company history, scroll sideways to see more",
+    "prevHistory": "Previous history",
+    "nextHistory": "Next history"
+  },
+  "history": {
+    "eyebrow": "HISTORY",
+    "title": "Company History",
+    "more": {
+      "label": "View full history →",
+      "href": "#"
+    },
+    "items": [
+      {
+        "year": "1980",
+        "title": [
+          "Opened in",
+          "Gwanghwamun"
+        ],
+        "memo": "\"People make books, and books make people\"",
+        "color": "#1F7A45",
+        "image": "/images/history/history-1980_recommended.jpg"
+      },
+      {
+        "year": "2013",
+        "title": [
+          "Korea's first",
+          "eBook membership",
+          "service 'sam'"
+        ],
+        "memo": "Launched in February",
+        "color": "#1B3A6B",
+        "image": "/images/history/history-2013.jpg"
+      },
+      {
+        "year": "2015",
+        "title": [
+          "Gwanghwamun store renewal,",
+          "Kyobo Art Space",
+          "opened"
+        ],
+        "memo": "November · Kauri table installed",
+        "color": "#1F7A45",
+        "image": "/images/history/history-2015_recommended.jpg"
+      },
+      {
+        "year": "2020",
+        "title": [
+          "40th",
+          "anniversary"
+        ],
+        "memo": "September · sam 7.8 eBook reader released",
+        "color": "#1B3A6B",
+        "image": "/images/history/history-2020.jpg"
+      },
+      {
+        "year": "2023",
+        "title": [
+          "Kyobo Book Centre &",
+          "Kyobo Hottracks",
+          "merged"
+        ],
+        "memo": "July",
+        "color": "#1F7A45",
+        "image": "/images/history/history-2023_recommended.jpg"
+      },
+      {
+        "year": "2026",
+        "title": [
+          "Suwon store opened"
+        ],
+        "memo": "July · No. 1 in KCSI for both large and online bookstores",
+        "color": "#1B3A6B",
+        "image": "/images/history/history-2026_recommended.jpg"
+      }
+    ]
   }
 }

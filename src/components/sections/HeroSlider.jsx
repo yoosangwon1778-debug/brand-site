@@ -6,6 +6,8 @@ import Eyebrow from '../common/Eyebrow'
 import ImageSlot from '../common/ImageSlot'
 
 const pad = (n) => String(n).padStart(2, '0')
+const DELAY = 5000
+const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 const Icon = ({ name }) => {
   const paths = {
@@ -26,15 +28,14 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
   const { t } = useTranslation()
   const total = slides.length
   const [index, setIndex] = useState(0)
-  const [playing, setPlaying] = useState(
-    () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  )
+  const [playing, setPlaying] = useState(() => !reduceMotion())
 
   const go = (n) => setIndex((n + total) % total)
+  const next = () => setIndex((i) => (i + 1) % total)
 
   useEffect(() => {
-    if (!playing) return
-    const id = setTimeout(() => setIndex((i) => (i + 1) % total), 5000)
+    if (!playing || !reduceMotion()) return
+    const id = setTimeout(next, DELAY)
     return () => clearTimeout(id)
   }, [index, playing, total])
 
@@ -79,7 +80,12 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
               {pad(index + 1)} <small>/ {pad(total)}</small>
             </span>
             <span className={styles.bar} aria-hidden="true">
-              <i className={styles.barFill} style={{ width: `${((index + 1) / total) * 100}%` }}></i>
+              <i
+                key={index}
+                className={`${styles.barFill}${playing ? '' : ` ${styles.paused}`}`}
+                style={{ animationDuration: `${DELAY}ms` }}
+                onAnimationEnd={next}
+              ></i>
             </span>
             <button
               className={styles.circle}

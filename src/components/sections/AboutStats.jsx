@@ -7,6 +7,8 @@ import FadeUp from '../common/FadeUp'
 import CountUp from './CountUp'
 import useInView from '../../hooks/useInView'
 
+const GAP = 400
+
 const AboutStats = ({ eyebrow, title, button, paragraphs, stats, note }) => {
   const [statsRef, statsInView] = useInView()
 
@@ -30,15 +32,19 @@ const AboutStats = ({ eyebrow, title, button, paragraphs, stats, note }) => {
           </div>
         </FadeUp>
 
-        <ul ref={statsRef} className={`fadeUp${statsInView ? ' inView' : ''} ${styles.stats}`}>
-          {stats.map((stat) => {
+        <ul ref={statsRef} className={styles.stats}>
+          {stats.map((stat, index) => {
             const to = Number(stat.number)
             const from = to === 1980 ? 1900 : 0
             return (
-            <li key={stat.label} className={styles.stat}>
+            <li
+              key={stat.label}
+              className={`fadeUp${statsInView ? ' inView' : ''} ${styles.stat}`}
+              style={{ transitionDelay: `${index * GAP}ms` }}
+            >
               <b className={styles.number}>
                 <span aria-hidden="true">
-                  <CountUp from={from} to={to} start={statsInView} />
+                  <CountUp from={from} to={to} start={statsInView} delay={index * GAP} />
                 </span>
                 <span className={styles.srOnly}>{stat.number}</span>
                 {stat.unit && <small>{stat.unit}</small>}

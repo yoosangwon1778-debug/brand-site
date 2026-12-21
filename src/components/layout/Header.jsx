@@ -15,6 +15,7 @@ const Header = ({ logo, menus, menuButtons = [], copyright }) => {
   const { t, i18n } = useTranslation()
   const [solid, setSolid] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+  const [activeHref, setActiveHref] = useState('')
   const [isCompact, setIsCompact] = useState(() => window.matchMedia(COMPACT).matches)
 
   useEffect(() => {
@@ -40,15 +41,29 @@ const Header = ({ logo, menus, menuButtons = [], copyright }) => {
       if (e.key === 'Escape') setMenuOpen(false)
     }
     window.addEventListener('keydown', onKey)
-    document.body.style.overflow = 'hidden'
+    document.documentElement.style.overflow = 'hidden'
     return () => {
       window.removeEventListener('keydown', onKey)
-      document.body.style.overflow = ''
+      document.documentElement.style.overflow = ''
     }
   }, [menuOpen])
 
   const headerClass = `${styles.header}${menuOpen ? ` ${styles.solid}` : solid ? ` ${styles.light}` : ''}`
   const close = () => setMenuOpen(false)
+
+  const changeLang = (code) => {
+    if (code === i18n.resolvedLanguage) return
+    const html = document.documentElement
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      i18n.changeLanguage(code)
+      return
+    }
+    html.classList.add('lang-fade')
+    setTimeout(() => {
+      i18n.changeLanguage(code)
+      html.classList.remove('lang-fade')
+    }, 250)
+  }
 
   const langSwitch = (
     <div className={styles.lang} role="group" aria-label={t('a11y.langGroup')}>
@@ -59,7 +74,7 @@ const Header = ({ logo, menus, menuButtons = [], copyright }) => {
             type="button"
             className={i18n.resolvedLanguage === item.code ? styles.active : undefined}
             aria-pressed={i18n.resolvedLanguage === item.code}
-            onClick={() => i18n.changeLanguage(item.code)}
+            onClick={() => changeLang(item.code)}
           >
             {item.label}
           </button>
@@ -75,7 +90,13 @@ const Header = ({ logo, menus, menuButtons = [], copyright }) => {
           <Logo name={logo} />
           <nav className={styles.nav} aria-label={t('a11y.mainNav')}>
             {menus.map((menu) => (
-              <a key={menu.href} href={menu.href}>
+              <a
+                key={menu.href}
+                href={menu.href}
+                className={activeHref === menu.href ? styles.active : undefined}
+                aria-current={activeHref === menu.href ? 'location' : undefined}
+                onClick={() => setActiveHref(menu.href)}
+              >
                 {menu.label}
               </a>
             ))}

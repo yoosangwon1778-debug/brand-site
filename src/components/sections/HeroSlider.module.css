@@ -127,8 +127,18 @@
   left: 0;
   top: 0;
   bottom: 0;
+  width: 100%;
   background-color: #fff;
-  transition: width 0.6s;
+  transform-origin: left;
+  animation: barGrow linear both;
+}
+.paused {
+  animation-play-state: paused;
+}
+@keyframes barGrow {
+  from {
+    transform: scaleX(0);
+  }
 }
 .circle {
   display: grid;

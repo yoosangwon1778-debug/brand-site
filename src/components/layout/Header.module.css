@@ -5,6 +5,12 @@
   right: 0;
   z-index: 20;
   background: transparent;
+  animation: headerDown 0.8s ease-out;
+}
+@keyframes headerDown {
+  from {
+    transform: translateY(-100%);
+  }
 }
 .header::before,
 .header::after {
@@ -43,7 +49,8 @@
   box-shadow: 14px 0 0 var(--ink);
 }
 .light .nav a:hover,
-.light .nav a:focus-visible {
+.light .nav a:focus-visible,
+.light .nav a.active {
   border-color: var(--ink);
 }
 .light .burger span {
@@ -80,12 +87,23 @@
   font-size: 15px;
   font-weight: 700;
 }
+.nav,
+.panelNav,
+.panelBtns {
+  transition: opacity 0.25s;
+}
+:global(.lang-fade) .nav,
+:global(.lang-fade) .panelNav,
+:global(.lang-fade) .panelBtns {
+  opacity: 0;
+}
 .nav a {
   padding: 6px 0;
   border-bottom: 2px solid transparent;
 }
 .nav a:hover,
-.nav a:focus-visible {
+.nav a:focus-visible,
+.nav a.active {
   border-color: #fff;
 }
 
@@ -240,13 +258,6 @@
 @media (min-width: 901px) and (max-width: 1279px) {
   .header::after {
     opacity: 1;
-  }
-  .panelNav,
-  .panelBtns {
-    max-width: 640px;
-  }
-  .panelBtns {
-    grid-template-columns: repeat(2, 240px);
   }
   .panel > div {
     padding-bottom: 48px;
