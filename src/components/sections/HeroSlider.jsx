@@ -40,7 +40,7 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
   }, [index, playing, total])
 
   return (
-    <section className={styles.hero} aria-roledescription="carousel" aria-label={t('a11y.heroLabel')}>
+    <section className={styles.hero} id="hero" aria-roledescription="carousel" aria-label={t('a11y.heroLabel')}>
       {slides.map((slide, i) => (
         <div
           key={i}

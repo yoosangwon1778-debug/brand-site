@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import styles from './Header.module.css'
 import Container from '../common/Container'
@@ -13,16 +13,29 @@ const LANGS = [
 
 const Header = ({ logo, menus, menuButtons = [], copyright }) => {
   const { t, i18n } = useTranslation()
+  const headerRef = useRef(null)
   const [solid, setSolid] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const [activeHref, setActiveHref] = useState('')
   const [isCompact, setIsCompact] = useState(() => window.matchMedia(COMPACT).matches)
 
   useEffect(() => {
-    const onScroll = () => setSolid(window.scrollY > 80)
+    const onScroll = () => {
+      const hero = document.getElementById('hero')
+      const header = headerRef.current
+      if (!hero || !header) {
+        setSolid(window.scrollY > 80)
+        return
+      }
+      setSolid(hero.getBoundingClientRect().bottom <= header.getBoundingClientRect().bottom)
+    }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+    }
   }, [])
 
   useEffect(() => {
@@ -84,7 +97,7 @@ const Header = ({ logo, menus, menuButtons = [], copyright }) => {
   )
 
   return (
-    <header className={headerClass}>
+    <header ref={headerRef} className={headerClass}>
       <Container>
         <div className={styles.inner}>
           <Logo name={logo} />
