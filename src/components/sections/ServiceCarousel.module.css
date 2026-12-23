@@ -56,6 +56,10 @@
 }
 
 .card img {
+  filter: grayscale(1);
+  transition: filter 0.6s;
+}
+.center img {
   filter: saturate(0.9);
 }
 

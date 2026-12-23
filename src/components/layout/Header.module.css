@@ -314,4 +314,20 @@
   .panelBtns a {
     font-size: 13px;
   }
+  .panelFoot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .panelFoot small {
+    order: -1;
+    line-height: 1.6;
+    text-wrap: balance;
+  }
+}
+
+@media (min-width: 1280px) {
+  .burger {
+    display: none;
+  }
 }

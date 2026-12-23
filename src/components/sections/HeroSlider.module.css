@@ -258,7 +258,14 @@
     display: none;
   }
   .circle:not(.step) {
+    width: 36px;
+    height: 36px;
     margin-left: auto;
-    border: 2px solid #fff;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+  }
+  .circle:not(.step) svg {
+    width: 12px;
+    height: 12px;
   }
 }
