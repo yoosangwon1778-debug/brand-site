@@ -39,8 +39,24 @@
   margin-top: 100px;
 }
 .stat {
+  position: relative;
   padding-top: 28px;
-  border-top: 2px solid var(--ink);
+}
+.stat::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.8s ease;
+  transition-delay: inherit;
+}
+.stat:global(.inView)::before {
+  transform: scaleX(1);
 }
 .number {
   color: var(--green);

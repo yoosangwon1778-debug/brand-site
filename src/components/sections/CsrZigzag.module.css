@@ -15,6 +15,14 @@
   aspect-ratio: 3 / 2;
   overflow: hidden;
   color: #fff;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1s cubic-bezier(0.77, 0, 0.18, 1);
+}
+.reverse .pic {
+  clip-path: inset(0 0 0 100%);
+}
+.row:global(.inView) .pic {
+  clip-path: inset(0);
 }
 
 .photo {
@@ -22,9 +30,13 @@
   inset: 0;
 }
 .photo img {
-  transition: transform 1.2s cubic-bezier(0.2, 0.6, 0.2, 1);
+  transform: scale(1.15);
+  transition: transform 1.4s cubic-bezier(0.2, 0.6, 0.2, 1);
 }
-.row:hover .photo img {
+.row:global(.inView) .photo img {
+  transform: none;
+}
+.row:global(.inView):hover .photo img {
   transform: scale(1.04);
 }
 

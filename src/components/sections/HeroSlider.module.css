@@ -158,10 +158,25 @@
   border-color: #fff;
 }
 .scroll {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   margin-left: auto;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.1em;
+}
+.arrow {
+  display: block;
+  animation: scrollBob 1s ease-in-out infinite alternate;
+}
+@keyframes scrollBob {
+  from {
+    transform: translateY(-4px);
+  }
+  to {
+    transform: translateY(4px);
+  }
 }
 
 @media (max-width: 1279px) {

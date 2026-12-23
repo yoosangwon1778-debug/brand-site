@@ -101,7 +101,10 @@ const HeroSlider = ({ eyebrow, title, desc, slides, scroll }) => {
             <button className={`${styles.circle} ${styles.step}`} type="button" aria-label={t('a11y.next')} onClick={() => go(index + 1)}>
               <Icon name="next" />
             </button>
-            <span className={styles.scroll}>{scroll}</span>
+            <span className={styles.scroll}>
+              {scroll}
+              <span className={styles.arrow} aria-hidden="true">↓</span>
+            </span>
           </div>
         </Container>
       </div>

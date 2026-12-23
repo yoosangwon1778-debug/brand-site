@@ -1,4 +1,9 @@
 .btn {
+  --fill: var(--ink);
+  --fill-text: #fff;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -7,13 +12,28 @@
   border: 1.5px solid var(--ink);
   font-size: 15px;
   font-weight: 700;
-  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+  transition: color 0.4s, border-color 0.4s;
 }
-
-.outline:hover,
-.outline:focus-visible {
-  background-color: var(--ink);
-  color: #fff;
+.btn::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: 250%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: var(--fill);
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.5s ease;
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: translate(-50%, -50%) scale(1);
+}
+.btn:hover,
+.btn:focus-visible {
+  color: var(--fill-text);
 }
 
 .white {
@@ -23,19 +43,13 @@
 }
 .white:hover,
 .white:focus-visible {
-  background-color: var(--ink);
   border-color: var(--ink);
-  color: #fff;
 }
 
 .outlineLight {
+  --fill: #fff;
+  --fill-text: var(--ink);
   border-color: #fff;
   background-color: var(--night);
   color: #fff;
-}
-
-.outlineLight:hover,
-.outlineLight:focus-visible {
-  background-color: #fff;
-  color: var(--ink);
 }

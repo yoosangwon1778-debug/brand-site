@@ -37,8 +37,9 @@
 }
 .header.light::after {
   opacity: 1;
-  background-color: #fff;
+  background-color: rgba(255, 255, 255, 0.82);
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
 }
 .light .nav,
 .light .util,
@@ -48,10 +49,8 @@
 .light .inner > a > i {
   box-shadow: 14px 0 0 var(--ink);
 }
-.light .nav a:hover,
-.light .nav a:focus-visible,
-.light .nav a.active {
-  border-color: var(--ink);
+.light .nav a::after {
+  background-color: var(--green);
 }
 .light .burger span {
   background-color: var(--ink);
@@ -69,13 +68,19 @@
   transition: height 0.3s;
 }
 .nav,
-.util,
-.inner > a {
+.util {
   transition: color 0.3s;
+}
+.inner > a {
+  transform-origin: left center;
+  transition: color 0.3s, transform 0.3s;
 }
 @media (min-width: 1280px) {
   .light .inner {
     height: 68px;
+  }
+  .light .inner > a {
+    transform: scale(0.85);
   }
 }
 
@@ -98,13 +103,24 @@
   opacity: 0;
 }
 .nav a {
+  position: relative;
   padding: 6px 0;
-  border-bottom: 2px solid transparent;
 }
-.nav a:hover,
-.nav a:focus-visible,
-.nav a.active {
-  border-color: #fff;
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #fff;
+  transform: translateX(-50%);
+  transition: width 0.3s, background-color 0.3s;
+}
+.nav a:hover::after,
+.nav a:focus-visible::after,
+.nav a.active::after {
+  width: 100%;
 }
 
 .util {
@@ -179,6 +195,13 @@
   overflow-y: auto;
   background-color: var(--dark);
   color: #fff;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s, visibility 0.4s;
+}
+.panelOpen {
+  opacity: 1;
+  visibility: visible;
 }
 .panel > div {
   display: flex;
@@ -191,14 +214,21 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 72px;
+  height: 64px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  font-size: 26px;
+  font-size: 22px;
   font-weight: 700;
-  transition: color 0.2s;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: color 0.2s, opacity 0.4s, transform 0.4s;
+}
+.panelOpen .panelNav a {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s, calc(var(--i) * 0.06s + 0.15s), calc(var(--i) * 0.06s + 0.15s);
 }
 .panelNav a span {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 400;
 }
 .panelNav a:hover,
@@ -272,7 +302,14 @@
     display: none;
   }
   .panel > div {
-    padding-top: 112px;
+    padding-top: 100px;
+  }
+  .panelNav a {
+    height: 56px;
+    font-size: 18px;
+  }
+  .panelNav a span {
+    font-size: 16px;
   }
   .panelBtns a {
     font-size: 13px;

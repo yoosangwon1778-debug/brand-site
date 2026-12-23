@@ -121,38 +121,36 @@ const Header = ({ logo, menus, menuButtons = [], copyright }) => {
         </div>
       </Container>
 
-      {menuOpen && (
-        <div id="site-menu" className={styles.panel}>
-          <Container>
-            <nav className={styles.panelNav} aria-label={t('a11y.fullNav')}>
-              {menus.map((menu) => (
-                <a key={menu.href} href={menu.href} onClick={close}>
-                  {menu.label}
-                  <span aria-hidden="true">→</span>
+      <div id="site-menu" className={`${styles.panel}${menuOpen ? ` ${styles.panelOpen}` : ''}`}>
+        <Container>
+          <nav className={styles.panelNav} aria-label={t('a11y.fullNav')}>
+            {menus.map((menu, i) => (
+              <a key={menu.href} href={menu.href} onClick={close} style={{ '--i': i }}>
+                {menu.label}
+                <span aria-hidden="true">→</span>
+              </a>
+            ))}
+          </nav>
+          {menuButtons.length > 0 && (
+            <div className={styles.panelBtns}>
+              {menuButtons.map((btn, i) => (
+                <a
+                  key={btn.label}
+                  href={btn.href}
+                  className={i === 0 ? styles.panelBtnFill : styles.panelBtnLine}
+                  onClick={close}
+                >
+                  {btn.label}
                 </a>
               ))}
-            </nav>
-            {menuButtons.length > 0 && (
-              <div className={styles.panelBtns}>
-                {menuButtons.map((btn, i) => (
-                  <a
-                    key={btn.label}
-                    href={btn.href}
-                    className={i === 0 ? styles.panelBtnFill : styles.panelBtnLine}
-                    onClick={close}
-                  >
-                    {btn.label}
-                  </a>
-                ))}
-              </div>
-            )}
-            <div className={styles.panelFoot}>
-              {langSwitch}
-              {copyright && <small>{copyright}</small>}
             </div>
-          </Container>
-        </div>
-      )}
+          )}
+          <div className={styles.panelFoot}>
+            {langSwitch}
+            {copyright && <small>{copyright}</small>}
+          </div>
+        </Container>
+      </div>
     </header>
   )
 }
